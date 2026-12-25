@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-25T20:32:00.943089+00:00",
-  "started_at": "2026-12-25T20:30:38.173868+00:00",
-  "finished_at": "2026-12-25T20:32:00.943096+00:00",
+  "generated_at": "2026-12-25T21:01:57.720814+00:00",
+  "started_at": "2026-12-25T21:00:43.753896+00:00",
+  "finished_at": "2026-12-25T21:01:57.720820+00:00",
   "stats": {
     "total_configs": 111,
-    "online": 79,
-    "offline": 32,
-    "avg_latency_ms": 114.5,
+    "online": 77,
+    "offline": 34,
+    "avg_latency_ms": 107.4,
     "avg_score": 42.3,
     "max_server_score": 60,
     "by_protocol": {
       "vless": 30,
       "vmess": 30,
-      "trojan": 21,
-      "shadowsocks": 30
+      "shadowsocks": 30,
+      "trojan": 21
     },
     "by_status": {
-      "excellent": 22,
-      "good": 56,
-      "offline": 32,
-      "fair": 1
+      "excellent": 27,
+      "good": 47,
+      "offline": 34,
+      "fair": 3
     }
   },
   "dedup": {
@@ -29,6 +29,86 @@
     "dedup_rate": 0.0
   },
   "configs": [
+    {
+      "protocol": "vless",
+      "host": "178.83.209.106",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "network": "tcp",
+      "security": "reality",
+      "sni": null,
+      "path": null,
+      "name": "VLESS",
+      "original_uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.106:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#",
+      "normalized": true,
+      "source_channel": "V2rayCollector",
+      "source_label": "V2Ray Collector",
+      "tags": [
+        "vmess",
+        "vless",
+        "trojan"
+      ],
+      "hash": "0f31f8522235ccc5",
+      "health": {
+        "status": "online",
+        "latency_ms": 102.7,
+        "ip": "178.83.209.106",
+        "error": null
+      },
+      "server_score": 53.8,
+      "score": 53.8,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 92.1,
+        "protocol": 95,
+        "source": 85,
+        "fingerprint": 90,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "excellent",
+      "rank": 1
+    },
+    {
+      "protocol": "vless",
+      "host": "ad3b88t.se5.h1clayd.shop",
+      "port": 443,
+      "uuid": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
+      "network": "tcp",
+      "security": "reality",
+      "sni": null,
+      "path": null,
+      "name": "VLESS",
+      "original_uri": "vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@ad3b88t.se5.h1clayd.shop:443?security=reality&amp;encryption=none&amp;pbk=9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=ad3b88t.se5.h1clayd.shop&amp;sid=72970fffa25bc747#",
+      "normalized": true,
+      "source_channel": "V2rayCollector",
+      "source_label": "V2Ray Collector",
+      "tags": [
+        "vmess",
+        "vless",
+        "trojan"
+      ],
+      "hash": "a2874384d6a0493f",
+      "health": {
+        "status": "online",
+        "latency_ms": 141.6,
+        "ip": "79.182.72.230",
+        "error": null
+      },
+      "server_score": 52.7,
+      "score": 52.7,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 86.3,
+        "protocol": 95,
+        "source": 85,
+        "fingerprint": 90,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "excellent",
+      "rank": 2
+    },
     {
       "protocol": "vless",
       "host": "15.204.97.219",
@@ -50,99 +130,17 @@
       "hash": "26fb15334907a7bc",
       "health": {
         "status": "online",
-        "latency_ms": 9.2,
+        "latency_ms": 71.2,
         "ip": "15.204.97.219",
         "error": null
       },
-      "server_score": 53.0,
-      "score": 53.0,
+      "server_score": 52.4,
+      "score": 52.4,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 100,
+        "health": 96.8,
         "protocol": 95,
         "source": 60,
-        "fingerprint": 90,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "excellent",
-      "rank": 1
-    },
-    {
-      "protocol": "vmess",
-      "host": "38.64.138.241",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "network": "tcp",
-      "tls": true,
-      "sni": null,
-      "path": null,
-      "name": "🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸",
-      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjgiLCJhZGQiOiIzOC42NC4xMzguMjQxIiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9#",
-      "normalized": true,
-      "source_channel": "V2rayCollector",
-      "source_label": "V2Ray Collector",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "b678f2e4bf64c799",
-      "health": {
-        "status": "online",
-        "latency_ms": 50.2,
-        "ip": "38.64.138.241",
-        "error": null
-      },
-      "server_score": 52.2,
-      "score": 52.2,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100.0,
-        "protocol": 75,
-        "source": 85,
-        "fingerprint": 80,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "excellent",
-      "rank": 2
-    },
-    {
-      "protocol": "vless",
-      "host": "79.182.72.98",
-      "port": 443,
-      "uuid": "63752397-93b6-4508-960e-d02af372e220",
-      "network": "tcp",
-      "security": "reality",
-      "sni": null,
-      "path": null,
-      "name": "VLESS",
-      "original_uri": "vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.98:443?security=reality&amp;encryption=none&amp;pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&amp;headerType=none&amp;type=tcp&amp;sni=4d4f0et.ee5.tidalnest.shop&amp;sid=e8295d03424ff37a#",
-      "normalized": true,
-      "source_channel": "V2rayCollector",
-      "source_label": "V2Ray Collector",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "7cd4defc8dd15bce",
-      "health": {
-        "status": "online",
-        "latency_ms": 165.7,
-        "ip": "79.182.72.98",
-        "error": null
-      },
-      "server_score": 52.0,
-      "score": 52.0,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 82.4,
-        "protocol": 95,
-        "source": 85,
         "fingerprint": 90,
         "uniqueness": 100,
         "freshness": 70
@@ -152,127 +150,44 @@
     },
     {
       "protocol": "vmess",
-      "host": "38.91.100.162",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "host": "104.17.137.127",
+      "port": 443,
+      "uuid": "47eab0de-97f9-49be-f2f3-2e4eb17268e6",
       "alter_id": 0,
-      "security": "auto",
-      "network": "tcp",
+      "security": "",
+      "network": "ws",
       "tls": true,
-      "sni": null,
-      "path": null,
-      "name": "🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸",
-      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjgiLCJhZGQiOiIzOC45MS4xMDAuMTYyIiwicG9ydCI6MTEzNzEsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==#",
+      "sni": "hk.niskakowski.ggff.net",
+      "path": "/aa",
+      "name": "🇭🇰香港3 | ⬇️ 3.1MB/s",
+      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HrfCfh7DpppnmuK8zIHwg4qyH77iPIDMuMU1CL3MiLCJhZGQiOiIxMDQuMTcuMTM3LjEyNyIsInBvcnQiOjQ0MywiaWQiOiI0N2VhYjBkZS05N2Y5LTQ5YmUtZjJmMy0yZTRlYjE3MjY4ZTYiLCJ0eXBlIjoiIiwiYWlkIjowLCJuZXQiOiJ3cyIsInRscyI6InRscyIsInNuaSI6ImhrLm5pc2tha293c2tpLmdnZmYubmV0IiwicGF0aCI6Ii9hYSIsImhvc3QiOiJoay5uaXNrYWtvd3NraS5nZ2ZmLm5ldCJ9",
       "normalized": true,
-      "source_channel": "V2rayCollector",
-      "source_label": "V2Ray Collector",
+      "source_channel": "FreeV2rays",
+      "source_label": "V2Ray آزاد",
       "tags": [
         "vmess",
-        "vless",
-        "trojan"
+        "vless"
       ],
-      "hash": "e8dd81386b2a634c",
+      "hash": "43e2f933ccce403f",
       "health": {
         "status": "online",
-        "latency_ms": 63.7,
-        "ip": "38.91.100.162",
+        "latency_ms": 6.3,
+        "ip": "104.17.137.127",
         "error": null
       },
       "server_score": 51.8,
       "score": 51.8,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 97.9,
+        "health": 100,
         "protocol": 75,
-        "source": 85,
-        "fingerprint": 80,
+        "source": 60,
+        "fingerprint": 95,
         "uniqueness": 100,
         "freshness": 70
       },
       "status": "excellent",
       "rank": 4
-    },
-    {
-      "protocol": "vmess",
-      "host": "time.is",
-      "port": 443,
-      "uuid": "b526926d-1474-4f41-985e-8b877cb840cd",
-      "alter_id": 0,
-      "security": "",
-      "network": "ws",
-      "tls": true,
-      "sni": "time.is",
-      "path": "/",
-      "name": "🇺🇸美国27 | ⬇️ 1.4MB/s",
-      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7jnvo7lm70yNyB8IOKsh++4jyAxLjRNQi9zIiwiYWRkIjoidGltZS5pcyIsInBvcnQiOjQ0MywiaWQiOiJiNTI2OTI2ZC0xNDc0LTRmNDEtOTg1ZS04Yjg3N2NiODQwY2QiLCJ0eXBlIjoiIiwiYWlkIjoiMCIsIm5ldCI6IndzIiwidGxzIjoidGxzIiwic25pIjoidGltZS5pcyIsInBhdGgiOiIvIiwiaG9zdCI6InNoczExMS5rZWppeGlhb3FpNjY2LnN0b3JlIn0=",
-      "normalized": true,
-      "source_channel": "FreeV2rays",
-      "source_label": "V2Ray آزاد",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "89a0422a2081d6e1",
-      "health": {
-        "status": "online",
-        "latency_ms": 5.3,
-        "ip": "172.67.68.157",
-        "error": null
-      },
-      "server_score": 51.8,
-      "score": 51.8,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 75,
-        "source": 60,
-        "fingerprint": 95,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "excellent",
-      "rank": 5
-    },
-    {
-      "protocol": "vmess",
-      "host": "104.19.32.0",
-      "port": 443,
-      "uuid": "93ea486a-bada-42a4-ac38-d088b320fa1e",
-      "alter_id": 0,
-      "security": "",
-      "network": "ws",
-      "tls": true,
-      "sni": "xmivideo.cfd",
-      "path": "/linkws",
-      "name": "🇫🇷法国2 | ⬇️ 4.1MB/s",
-      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+Hq/Cfh7fms5Xlm70yIHwg4qyH77iPIDQuMU1CL3MiLCJhZGQiOiIxMDQuMTkuMzIuMCIsInBvcnQiOjQ0MywiaWQiOiI5M2VhNDg2YS1iYWRhLTQyYTQtYWMzOC1kMDg4YjMyMGZhMWUiLCJ0eXBlIjoiIiwiYWlkIjowLCJuZXQiOiJ3cyIsInRscyI6InRscyIsInNuaSI6InhtaXZpZGVvLmNmZCIsInBhdGgiOiIvbGlua3dzIiwiaG9zdCI6InhtaXZpZGVvLmNmZCJ9",
-      "normalized": true,
-      "source_channel": "FreeV2rays",
-      "source_label": "V2Ray آزاد",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "2528cd969ed8a72b",
-      "health": {
-        "status": "online",
-        "latency_ms": 6.1,
-        "ip": "104.19.32.0",
-        "error": null
-      },
-      "server_score": 51.8,
-      "score": 51.8,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 75,
-        "source": 60,
-        "fingerprint": 95,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "excellent",
-      "rank": 6
     },
     {
       "protocol": "vless",
@@ -296,8 +211,8 @@
       "hash": "16c61c642854f2a9",
       "health": {
         "status": "online",
-        "latency_ms": 8.9,
-        "ip": "18.161.6.10",
+        "latency_ms": 6.2,
+        "ip": "13.227.65.57",
         "error": null
       },
       "server_score": 51.6,
@@ -312,7 +227,48 @@
         "freshness": 70
       },
       "status": "excellent",
-      "rank": 7
+      "rank": 5
+    },
+    {
+      "protocol": "vmess",
+      "host": "xcf037.facai2024.com",
+      "port": 443,
+      "uuid": "d9863037-0463-4615-e972-36ba9662d1e9",
+      "alter_id": 0,
+      "security": "",
+      "network": "ws",
+      "tls": true,
+      "sni": "xcf037.facai2024.com",
+      "path": "/d9863037",
+      "name": "🇺🇸美国24 | ⬇️ 3.4MB/s",
+      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7jnvo7lm70yNCB8IOKsh++4jyAzLjRNQi9zIiwiYWRkIjoieGNmMDM3LmZhY2FpMjAyNC5jb20iLCJwb3J0Ijo0NDMsImlkIjoiZDk4NjMwMzctMDQ2My00NjE1LWU5NzItMzZiYTk2NjJkMWU5IiwidHlwZSI6IiIsImFpZCI6MCwibmV0Ijoid3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4Y2YwMzcuZmFjYWkyMDI0LmNvbSIsInBhdGgiOiIvZDk4NjMwMzciLCJob3N0IjoieGNmMDM3LmZhY2FpMjAyNC5jb20ifQ==",
+      "normalized": true,
+      "source_channel": "FreeV2rays",
+      "source_label": "V2Ray آزاد",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "78bc15c030377bf7",
+      "health": {
+        "status": "online",
+        "latency_ms": 65.9,
+        "ip": "45.146.82.234",
+        "error": null
+      },
+      "server_score": 51.3,
+      "score": 51.3,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 97.6,
+        "protocol": 75,
+        "source": 60,
+        "fingerprint": 95,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "excellent",
+      "rank": 6
     },
     {
       "protocol": "vmess",
@@ -337,15 +293,56 @@
       "hash": "0fe1fd387375e47a",
       "health": {
         "status": "online",
-        "latency_ms": 56.8,
+        "latency_ms": 24.4,
         "ip": "178.93.212.222",
         "error": null
       },
-      "server_score": 51.0,
-      "score": 51.0,
+      "server_score": 51.1,
+      "score": 51.1,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 99.0,
+        "health": 100,
+        "protocol": 75,
+        "source": 60,
+        "fingerprint": 90,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "excellent",
+      "rank": 7
+    },
+    {
+      "protocol": "vmess",
+      "host": "178.93.212.170",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alter_id": 0,
+      "security": "auto",
+      "network": "tcp",
+      "tls": true,
+      "sni": "xmfhlpy.com",
+      "path": "",
+      "name": "VMess",
+      "original_uri": "vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIiIsDQogICJhZGQiOiAiMTc4LjkzLjIxMi4xNzAiLA0KICAicG9ydCI6ICIxMjcwIiwNCiAgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAidGNwIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogIiIsDQogICJwYXRoIjogIiIsDQogICJ0bHMiOiAidGxzIiwNCiAgInNuaSI6ICJ4bWZobHB5LmNvbSIsDQogICJhbHBuIjogIiINCn0=",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "e4072229cad218ff",
+      "health": {
+        "status": "online",
+        "latency_ms": 24.4,
+        "ip": "178.93.212.170",
+        "error": null
+      },
+      "server_score": 51.1,
+      "score": 51.1,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
         "protocol": 75,
         "source": 60,
         "fingerprint": 90,
@@ -378,15 +375,15 @@
       "hash": "06640ba2684e68c2",
       "health": {
         "status": "online",
-        "latency_ms": 55.0,
+        "latency_ms": 36.6,
         "ip": "92.113.194.8",
         "error": null
       },
-      "server_score": 51.0,
-      "score": 51.0,
+      "server_score": 51.1,
+      "score": 51.1,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 99.2,
+        "health": 100,
         "protocol": 75,
         "source": 60,
         "fingerprint": 90,
@@ -395,47 +392,6 @@
       },
       "status": "excellent",
       "rank": 9
-    },
-    {
-      "protocol": "vmess",
-      "host": "178.93.212.170",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "network": "tcp",
-      "tls": true,
-      "sni": "xmfhlpy.com",
-      "path": "",
-      "name": "VMess",
-      "original_uri": "vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIiIsDQogICJhZGQiOiAiMTc4LjkzLjIxMi4xNzAiLA0KICAicG9ydCI6ICIxMjcwIiwNCiAgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAidGNwIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogIiIsDQogICJwYXRoIjogIiIsDQogICJ0bHMiOiAidGxzIiwNCiAgInNuaSI6ICJ4bWZobHB5LmNvbSIsDQogICJhbHBuIjogIiINCn0=",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "e4072229cad218ff",
-      "health": {
-        "status": "online",
-        "latency_ms": 56.3,
-        "ip": "178.93.212.170",
-        "error": null
-      },
-      "server_score": 51.0,
-      "score": 51.0,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 99.1,
-        "protocol": 75,
-        "source": 60,
-        "fingerprint": 90,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "excellent",
-      "rank": 10
     },
     {
       "protocol": "vmess",
@@ -460,15 +416,15 @@
       "hash": "8c6962c8c9cf07f9",
       "health": {
         "status": "online",
-        "latency_ms": 57.8,
+        "latency_ms": 25.1,
         "ip": "157.254.251.17",
         "error": null
       },
-      "server_score": 50.9,
-      "score": 50.9,
+      "server_score": 51.1,
+      "score": 51.1,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 98.8,
+        "health": 100,
         "protocol": 75,
         "source": 60,
         "fingerprint": 90,
@@ -476,19 +432,19 @@
         "freshness": 70
       },
       "status": "excellent",
-      "rank": 11
+      "rank": 10
     },
     {
       "protocol": "vless",
-      "host": "188.208.49.7",
-      "port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "host": "aws12-4383.ir-learn.com",
+      "port": 443,
+      "uuid": "117a1ac9-67ed-4857-afe0-b71e36df2e1c",
       "network": "tcp",
       "security": "none",
       "sni": null,
-      "path": null,
+      "path": "/Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39",
       "name": "VLESS",
-      "original_uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.208.49.7:52014?&amp;security=reality&amp;flow=xtls-rprx-vision&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;sid=d4b7e8c1a9f2b3e5&amp;fp=random&amp;sni=cloudflare.com&amp;type=tcp&amp;headerType=none&amp;host=cloudflare.com&amp;path=%2F#",
+      "original_uri": "vless://117a1ac9-67ed-4857-afe0-b71e36df2e1c@aws12-4383.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dsw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;insecure=0&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=aws12-4383.ir-learn.com#",
       "normalized": true,
       "source_channel": "V2rayCollector",
       "source_label": "V2Ray Collector",
@@ -497,18 +453,18 @@
         "vless",
         "trojan"
       ],
-      "hash": "be68d9b434099e85",
+      "hash": "3e75d1525f8aa322",
       "health": {
         "status": "online",
-        "latency_ms": 80.6,
-        "ip": "188.208.49.7",
+        "latency_ms": 21.2,
+        "ip": "16.52.223.57",
         "error": null
       },
-      "server_score": 49.6,
-      "score": 49.6,
+      "server_score": 50.4,
+      "score": 50.4,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 95.4,
+        "health": 100,
         "protocol": 95,
         "source": 85,
         "fingerprint": 50,
@@ -516,49 +472,7 @@
         "freshness": 70
       },
       "status": "excellent",
-      "rank": 12
-    },
-    {
-      "protocol": "vmess",
-      "host": "185.164.175.33",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "network": "tcp",
-      "tls": true,
-      "sni": null,
-      "path": null,
-      "name": "🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹",
-      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVlXHVkODNjXHVkZGY5IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZWVcdWQ4M2NcdWRkZjkiLCJhZGQiOiIxODUuMTY0LjE3NS4zMyIsInBvcnQiOjExMzcxLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=#",
-      "normalized": true,
-      "source_channel": "V2rayCollector",
-      "source_label": "V2Ray Collector",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "d05ab88fbfacb649",
-      "health": {
-        "status": "online",
-        "latency_ms": 156.2,
-        "ip": "185.164.175.33",
-        "error": null
-      },
-      "server_score": 49.3,
-      "score": 49.3,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 84.0,
-        "protocol": 75,
-        "source": 85,
-        "fingerprint": 80,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "excellent",
-      "rank": 13
+      "rank": 11
     },
     {
       "protocol": "vmess",
@@ -583,15 +497,15 @@
       "hash": "be865bf9700c9a37",
       "health": {
         "status": "online",
-        "latency_ms": 122.6,
+        "latency_ms": 84.0,
         "ip": "78.105.114.15",
         "error": null
       },
-      "server_score": 49.2,
-      "score": 49.2,
+      "server_score": 50.2,
+      "score": 50.2,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 89.1,
+        "health": 94.9,
         "protocol": 75,
         "source": 60,
         "fingerprint": 90,
@@ -599,192 +513,87 @@
         "freshness": 70
       },
       "status": "excellent",
-      "rank": 14
+      "rank": 12
     },
     {
-      "protocol": "trojan",
-      "host": "45.128.76.242",
+      "protocol": "vless",
+      "host": "179.254.166.6",
       "port": 443,
-      "password": "***",
+      "uuid": "adbd32cd-5086-413b-bb93-66b01ac33f7c",
+      "network": "tcp",
+      "security": "none",
       "sni": null,
-      "name": "✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree",
-      "original_uri": "trojan://humanity@45.128.76.242:443?path=%2Fassignment&amp;security=tls&amp;alpn=http%2F1.1&amp;insecure=0&amp;host=www.trusteeforward.com&amp;type=ws&amp;allowInsecure=0&amp;sni=www.trusteeforward.com#%E2%9C%94%EF%B8%8E%F0%9D%90%9C%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%A5%E2%9E%AA%40ConfigV2rayForFree",
+      "path": null,
+      "name": "VLESS",
+      "original_uri": "vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@179.254.166.6:443?mode=gun&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;fp=firefox&amp;type=grpc&amp;serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F&amp;allowInsecure=0&amp;sni=voucherportal.cleanfoodshop.org#",
       "normalized": true,
-      "source_channel": "configV2rayForFree",
-      "source_label": "کانفیگ رایگان V2Ray",
+      "source_channel": "V2rayCollector",
+      "source_label": "V2Ray Collector",
       "tags": [
         "vmess",
         "vless",
         "trojan"
       ],
-      "hash": "200b14b1cd010db6",
+      "hash": "d464231489be73ea",
       "health": {
         "status": "online",
-        "latency_ms": 7.5,
-        "ip": "45.128.76.242",
+        "latency_ms": 88.2,
+        "ip": "179.254.166.6",
         "error": null
       },
-      "server_score": 49.0,
-      "score": 49.0,
+      "server_score": 49.4,
+      "score": 49.4,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 75,
+        "health": 94.3,
+        "protocol": 95,
+        "source": 85,
         "fingerprint": 50,
         "uniqueness": 100,
         "freshness": 70
       },
       "status": "excellent",
-      "rank": 15
+      "rank": 13
     },
     {
-      "protocol": "trojan",
-      "host": "188.114.96.4",
-      "port": 2083,
-      "password": "***",
+      "protocol": "vless",
+      "host": "sc-thenetherlands1.09vpn.com",
+      "port": 80,
+      "uuid": "40cc9b52-25b8-4cd5-8b45-715ae26e6baf",
+      "network": "tcp",
+      "security": "none",
       "sni": null,
-      "name": "✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree",
-      "original_uri": "trojan://nzrc4ma4087c1ukr@188.114.96.4:2083?path=%2FWWEiIlL225IiiILl&amp;security=tls&amp;insecure=0&amp;host=dl1.rahetejarat.com&amp;fp=chrome&amp;type=httpupgrade&amp;allowInsecure=0&amp;sni=dl2.rahetejarat.com#%E2%9C%94%EF%B8%8E%F0%9D%90%9C%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%A5%E2%9E%AA%40ConfigV2rayForFree",
+      "path": "/vless/",
+      "name": "VLESS",
+      "original_uri": "vless://40cc9b52-25b8-4cd5-8b45-715ae26e6baf@sc-thenetherlands1.09vpn.com:80?path=%2Fvless%2F&amp;security=&amp;encryption=none&amp;host=sc-thenetherlands1.09vpn.com&amp;type=ws#",
       "normalized": true,
-      "source_channel": "configV2rayForFree",
-      "source_label": "کانفیگ رایگان V2Ray",
+      "source_channel": "V2rayCollector",
+      "source_label": "V2Ray Collector",
       "tags": [
         "vmess",
         "vless",
         "trojan"
       ],
-      "hash": "8aba279587ba445d",
+      "hash": "4c13d3450ef121a6",
       "health": {
         "status": "online",
-        "latency_ms": 6.2,
-        "ip": "188.114.96.4",
+        "latency_ms": 86.5,
+        "ip": "163.172.214.188",
         "error": null
       },
-      "server_score": 49.0,
-      "score": 49.0,
+      "server_score": 49.4,
+      "score": 49.4,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 75,
+        "health": 94.5,
+        "protocol": 95,
+        "source": 85,
         "fingerprint": 50,
         "uniqueness": 100,
         "freshness": 70
       },
       "status": "excellent",
-      "rank": 16
-    },
-    {
-      "protocol": "trojan",
-      "host": "104.18.154.96",
-      "port": 2083,
-      "password": "***",
-      "sni": null,
-      "name": "✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree",
-      "original_uri": "trojan://nzrc4ma4087c1ukr@104.18.154.96:2083?path=%2FWWEiIlL225IiiILl&amp;security=tls&amp;insecure=0&amp;host=dl1.rahetejarat.com&amp;fp=chrome&amp;type=httpupgrade&amp;allowInsecure=0&amp;sni=dl2.rahetejarat.com#%E2%9C%94%EF%B8%8E%F0%9D%90%9C%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%A5%E2%9E%AA%40ConfigV2rayForFree",
-      "normalized": true,
-      "source_channel": "configV2rayForFree",
-      "source_label": "کانفیگ رایگان V2Ray",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "cf089fe9d8c5c41b",
-      "health": {
-        "status": "online",
-        "latency_ms": 6.4,
-        "ip": "104.18.154.96",
-        "error": null
-      },
-      "server_score": 49.0,
-      "score": 49.0,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 75,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "excellent",
-      "rank": 17
-    },
-    {
-      "protocol": "trojan",
-      "host": "188.114.96.1",
-      "port": 2083,
-      "password": "***",
-      "sni": null,
-      "name": "✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree",
-      "original_uri": "trojan://nzrc4ma4087c1ukr@188.114.96.1:2083?path=%2FWWEiIlL225IiiILl&amp;security=tls&amp;insecure=0&amp;host=dl1.rahetejarat.com&amp;fp=chrome&amp;type=httpupgrade&amp;allowInsecure=0&amp;sni=dl2.rahetejarat.com#%E2%9C%94%EF%B8%8E%F0%9D%90%9C%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%A5%E2%9E%AA%40ConfigV2rayForFree",
-      "normalized": true,
-      "source_channel": "configV2rayForFree",
-      "source_label": "کانفیگ رایگان V2Ray",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "48215b2686e26167",
-      "health": {
-        "status": "online",
-        "latency_ms": 6.1,
-        "ip": "188.114.96.1",
-        "error": null
-      },
-      "server_score": 49.0,
-      "score": 49.0,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 75,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "excellent",
-      "rank": 18
-    },
-    {
-      "protocol": "trojan",
-      "host": "188.114.96.5",
-      "port": 2083,
-      "password": "***",
-      "sni": null,
-      "name": "✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree",
-      "original_uri": "trojan://nzrc4ma4087c1ukr@188.114.96.5:2083?path=%2FWWEiIlL225IiiILl&amp;security=tls&amp;insecure=0&amp;host=dl1.rahetejarat.com&amp;fp=chrome&amp;type=httpupgrade&amp;allowInsecure=0&amp;sni=dl2.rahetejarat.com#%E2%9C%94%EF%B8%8E%F0%9D%90%9C%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%A5%E2%9E%AA%40ConfigV2rayForFree",
-      "normalized": true,
-      "source_channel": "configV2rayForFree",
-      "source_label": "کانفیگ رایگان V2Ray",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "51f02790b2754253",
-      "health": {
-        "status": "online",
-        "latency_ms": 5.2,
-        "ip": "188.114.96.5",
-        "error": null
-      },
-      "server_score": 49.0,
-      "score": 49.0,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 75,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "excellent",
-      "rank": 19
+      "rank": 14
     },
     {
       "protocol": "vmess",
@@ -810,15 +619,15 @@
       "hash": "ad5fb02b6e9b6b15",
       "health": {
         "status": "online",
-        "latency_ms": 86.9,
+        "latency_ms": 68.9,
         "ip": "84.17.41.2",
         "error": null
       },
-      "server_score": 48.8,
-      "score": 48.8,
+      "server_score": 49.3,
+      "score": 49.3,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 94.5,
+        "health": 97.2,
         "protocol": 75,
         "source": 85,
         "fingerprint": 60,
@@ -826,383 +635,7 @@
         "freshness": 70
       },
       "status": "excellent",
-      "rank": 20
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "38.91.107.244",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "***",
-      "name": "Shadowsocks",
-      "original_uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.107.244:19999#",
-      "normalized": true,
-      "source_channel": "V2rayCollector",
-      "source_label": "V2Ray Collector",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "3172a0e0cf76b779",
-      "health": {
-        "status": "online",
-        "latency_ms": 73.4,
-        "ip": "38.91.107.244",
-        "error": null
-      },
-      "server_score": 48.4,
-      "score": 48.4,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 96.5,
-        "protocol": 80,
-        "source": 85,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "excellent",
-      "rank": 21
-    },
-    {
-      "protocol": "vless",
-      "host": "207.244.243.12",
-      "port": 443,
-      "uuid": "a33f9fb8-51bb-46d0-8d3a-6b54fdc15943",
-      "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": null,
-      "name": " ",
-      "original_uri": "vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=www.cloudflare.com&amp;fp=chrome&amp;pbk=7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg&amp;sid=d5f348390b201e86&amp;type=tcp&amp;headerType=none#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "dae36e57fbaf3fdb",
-      "health": {
-        "status": "online",
-        "latency_ms": 49.6,
-        "ip": "207.244.243.12",
-        "error": null
-      },
-      "server_score": 48.1,
-      "score": 48.1,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 95,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "excellent",
-      "rank": 22
-    },
-    {
-      "protocol": "vless",
-      "host": "18.171.108.153",
-      "port": 443,
-      "uuid": "80e679e1-36ba-4f0d-a0b6-6f14674e18ef",
-      "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": "/Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh",
-      "name": "VLESS",
-      "original_uri": "vless://80e679e1-36ba-4f0d-a0b6-6f14674e18ef@18.171.108.153:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dvrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;insecure=0&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=aws13-e282.ir-learn.com#",
-      "normalized": true,
-      "source_channel": "V2rayCollector",
-      "source_label": "V2Ray Collector",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "9bd29c484e7f7bc9",
-      "health": {
-        "status": "online",
-        "latency_ms": 145.8,
-        "ip": "18.171.108.153",
-        "error": null
-      },
-      "server_score": 47.8,
-      "score": 47.8,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 85.6,
-        "protocol": 95,
-        "source": 85,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 23
-    },
-    {
-      "protocol": "trojan",
-      "host": "sclass-b1.catcat321.com",
-      "port": 20027,
-      "password": "***",
-      "sni": null,
-      "name": " ",
-      "original_uri": "trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20027?security=tls&amp;sni=hk.catxstar.com&amp;fp=chrome&amp;type=tcp&amp;headerType=none#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "7fdc48b20def8efe",
-      "health": {
-        "status": "online",
-        "latency_ms": 32.1,
-        "ip": "157.254.38.210",
-        "error": null
-      },
-      "server_score": 47.7,
-      "score": 47.7,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 24
-    },
-    {
-      "protocol": "trojan",
-      "host": "172.64.152.23",
-      "port": 443,
-      "password": "***",
-      "sni": null,
-      "name": " ",
-      "original_uri": "trojan://humanity@172.64.152.23:443?security=tls&amp;sni=www.calmlunch.com&amp;type=ws&amp;host=www.calmlunch.com&amp;path=%2Fassignment#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "62fdebfec4439857",
-      "health": {
-        "status": "online",
-        "latency_ms": 5.9,
-        "ip": "172.64.152.23",
-        "error": null
-      },
-      "server_score": 47.7,
-      "score": 47.7,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 25
-    },
-    {
-      "protocol": "trojan",
-      "host": "sclass-b1.catcat321.com",
-      "port": 20028,
-      "password": "***",
-      "sni": null,
-      "name": " ",
-      "original_uri": "trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20028?security=tls&amp;sni=hk.catxstar.com&amp;fp=chrome&amp;type=tcp&amp;headerType=none#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "f45b33b1202c3eb9",
-      "health": {
-        "status": "online",
-        "latency_ms": 31.9,
-        "ip": "157.254.38.210",
-        "error": null
-      },
-      "server_score": 47.7,
-      "score": 47.7,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 26
-    },
-    {
-      "protocol": "trojan",
-      "host": "185.18.250.252",
-      "port": 443,
-      "password": "***",
-      "sni": null,
-      "name": " ",
-      "original_uri": "trojan://humanity@185.18.250.252:443?security=tls&amp;sni=www.calmlunch.com&amp;type=ws&amp;host=www.calmlunch.com&amp;path=%2Fassignment#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "40a8c18a1a21cf40",
-      "health": {
-        "status": "online",
-        "latency_ms": 6.1,
-        "ip": "185.18.250.252",
-        "error": null
-      },
-      "server_score": 47.7,
-      "score": 47.7,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 27
-    },
-    {
-      "protocol": "trojan",
-      "host": "23.247.137.64",
-      "port": 443,
-      "password": "***",
-      "sni": null,
-      "name": "United State Nato",
-      "original_uri": "trojan://3c4e10af98c30972@23.247.137.64:443?mode=gun&amp;security=tls&amp;fp=chrome&amp;type=grpc&amp;serviceName=db&amp;sni=n2.gladns.com#United%20State%20Nato",
-      "normalized": true,
-      "source_channel": "free4allVPN",
-      "source_label": "VPN برای همه",
-      "tags": [
-        "vmess",
-        "trojan"
-      ],
-      "hash": "0aae025777195f03",
-      "health": {
-        "status": "online",
-        "latency_ms": 29.2,
-        "ip": "23.247.137.64",
-        "error": null
-      },
-      "server_score": 47.7,
-      "score": 47.7,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 28
-    },
-    {
-      "protocol": "vless",
-      "host": "18.132.111.158",
-      "port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
-      "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": null,
-      "name": "(S101)",
-      "original_uri": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.132.111.158:22222?encryption=none&amp;security=none&amp;type=tcp#(S101)",
-      "normalized": true,
-      "source_channel": "PrivateVPNs",
-      "source_label": "VPN خصوصی",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "2949cf3129fe9bc6",
-      "health": {
-        "status": "online",
-        "latency_ms": 137.9,
-        "ip": "18.132.111.158",
-        "error": null
-      },
-      "server_score": 47.6,
-      "score": 47.6,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 86.8,
-        "protocol": 95,
-        "source": 80,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 29
-    },
-    {
-      "protocol": "vless",
-      "host": "18.132.236.232",
-      "port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
-      "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": null,
-      "name": "(S102)",
-      "original_uri": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.132.236.232:22222?encryption=none&amp;security=none&amp;type=tcp#(S102)",
-      "normalized": true,
-      "source_channel": "PrivateVPNs",
-      "source_label": "VPN خصوصی",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "219d04579ee13edf",
-      "health": {
-        "status": "online",
-        "latency_ms": 139.4,
-        "ip": "18.132.236.232",
-        "error": null
-      },
-      "server_score": 47.5,
-      "score": 47.5,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 86.6,
-        "protocol": 95,
-        "source": 80,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 30
+      "rank": 15
     },
     {
       "protocol": "vless",
@@ -1226,35 +659,35 @@
       "hash": "6c8664c81f1508e1",
       "health": {
         "status": "online",
-        "latency_ms": 161.4,
+        "latency_ms": 100.3,
         "ip": "185.143.234.235",
         "error": null
       },
-      "server_score": 47.4,
-      "score": 47.4,
+      "server_score": 49.0,
+      "score": 49.0,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 83.1,
+        "health": 92.5,
         "protocol": 95,
         "source": 85,
         "fingerprint": 50,
         "uniqueness": 100,
         "freshness": 70
       },
-      "status": "good",
-      "rank": 31
+      "status": "excellent",
+      "rank": 16
     },
     {
       "protocol": "vless",
-      "host": "35.181.157.93",
+      "host": "18.132.236.232",
       "port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "network": "tcp",
       "security": "none",
       "sni": null,
       "path": null,
-      "name": "(S103)",
-      "original_uri": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.181.157.93:22222?encryption=none&amp;security=none&amp;type=tcp#(S103)",
+      "name": "(S102)",
+      "original_uri": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.132.236.232:22222?encryption=none&amp;security=none&amp;type=tcp#(S102)",
       "normalized": true,
       "source_channel": "PrivateVPNs",
       "source_label": "VPN خصوصی",
@@ -1263,419 +696,290 @@
         "vless",
         "trojan"
       ],
-      "hash": "d0555effa74057f3",
+      "hash": "219d04579ee13edf",
       "health": {
         "status": "online",
-        "latency_ms": 144.1,
-        "ip": "35.181.157.93",
+        "latency_ms": 83.4,
+        "ip": "18.132.236.232",
         "error": null
       },
-      "server_score": 47.4,
-      "score": 47.4,
+      "server_score": 49.0,
+      "score": 49.0,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 85.9,
+        "health": 95.0,
         "protocol": 95,
         "source": 80,
         "fingerprint": 50,
         "uniqueness": 100,
         "freshness": 70
       },
-      "status": "good",
-      "rank": 32
+      "status": "excellent",
+      "rank": 17
     },
     {
       "protocol": "shadowsocks",
-      "host": "45.43.206.18",
+      "host": "38.91.107.244",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "***",
-      "name": "🇺🇸 22@shadowsockskeys",
-      "original_uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.18:19999#%F0%9F%87%BA%F0%9F%87%B8%2022%40shadowsockskeys",
+      "name": "Shadowsocks",
+      "original_uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.107.244:19999#",
       "normalized": true,
-      "source_channel": "ShadowsocksKeys",
-      "source_label": "Shadowsocks Keys",
+      "source_channel": "V2rayCollector",
+      "source_label": "V2Ray Collector",
       "tags": [
-        "shadowsocks"
+        "vmess",
+        "vless",
+        "trojan"
       ],
-      "hash": "2a848870bd322231",
+      "hash": "3172a0e0cf76b779",
       "health": {
         "status": "online",
-        "latency_ms": 31.1,
-        "ip": "45.43.206.18",
+        "latency_ms": 26.5,
+        "ip": "38.91.107.244",
         "error": null
       },
-      "server_score": 46.8,
-      "score": 46.8,
+      "server_score": 49.0,
+      "score": 49.0,
       "max_server_score": 60,
       "score_breakdown": {
         "health": 100,
         "protocol": 80,
-        "source": 60,
+        "source": 85,
         "fingerprint": 50,
         "uniqueness": 100,
         "freshness": 70
       },
-      "status": "good",
-      "rank": 33
+      "status": "excellent",
+      "rank": 18
     },
     {
-      "protocol": "shadowsocks",
-      "host": "185.215.132.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
+      "protocol": "trojan",
+      "host": "104.18.154.96",
+      "port": 2083,
       "password": "***",
-      "name": "@ghand_sheken",
-      "original_uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#%40ghand_sheken",
+      "sni": null,
+      "name": "✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree",
+      "original_uri": "trojan://nzrc4ma4087c1ukr@104.18.154.96:2083?path=%2FWWEiIlL225IiiILl&amp;security=tls&amp;insecure=0&amp;host=dl1.rahetejarat.com&amp;fp=chrome&amp;type=httpupgrade&amp;allowInsecure=0&amp;sni=dl2.rahetejarat.com#%E2%9C%94%EF%B8%8E%F0%9D%90%9C%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%A5%E2%9E%AA%40ConfigV2rayForFree",
       "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
+      "source_channel": "configV2rayForFree",
+      "source_label": "کانفیگ رایگان V2Ray",
       "tags": [
         "vmess",
-        "vless"
+        "vless",
+        "trojan"
       ],
-      "hash": "e78820ef64570ed1",
+      "hash": "cf089fe9d8c5c41b",
       "health": {
         "status": "online",
-        "latency_ms": 59.2,
-        "ip": "185.215.132.9",
+        "latency_ms": 5.5,
+        "ip": "104.18.154.96",
         "error": null
       },
-      "server_score": 46.6,
-      "score": 46.6,
+      "server_score": 49.0,
+      "score": 49.0,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 98.6,
-        "protocol": 80,
-        "source": 60,
+        "health": 100,
+        "protocol": 90,
+        "source": 75,
         "fingerprint": 50,
         "uniqueness": 100,
         "freshness": 70
       },
-      "status": "good",
-      "rank": 34
+      "status": "excellent",
+      "rank": 19
     },
     {
       "protocol": "trojan",
-      "host": "sclass-c2.catcat321.com",
-      "port": 20003,
-      "password": "***",
-      "sni": null,
-      "name": " ",
-      "original_uri": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&amp;insecure=0&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;allowInsecure=0&amp;sni=hk.catxstar.com#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "58a76a00442108e9",
-      "health": {
-        "status": "online",
-        "latency_ms": 32.2,
-        "ip": "157.254.38.210",
-        "error": null
-      },
-      "server_score": 46.5,
-      "score": 46.5,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 80,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 35
-    },
-    {
-      "protocol": "trojan",
-      "host": "188.114.98.0",
+      "host": "45.128.76.242",
       "port": 443,
       "password": "***",
       "sni": null,
-      "name": " ",
-      "original_uri": "trojan://humanity@188.114.98.0:443?security=tls&amp;sni=www.creationlong.org&amp;type=ws&amp;host=www.creationlong.org&amp;path=%2Fassignment#%20",
+      "name": "✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree",
+      "original_uri": "trojan://humanity@45.128.76.242:443?path=%2Fassignment&amp;security=tls&amp;alpn=http%2F1.1&amp;insecure=0&amp;host=www.trusteeforward.com&amp;type=ws&amp;allowInsecure=0&amp;sni=www.trusteeforward.com#%E2%9C%94%EF%B8%8E%F0%9D%90%9C%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%A5%E2%9E%AA%40ConfigV2rayForFree",
       "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
+      "source_channel": "configV2rayForFree",
+      "source_label": "کانفیگ رایگان V2Ray",
       "tags": [
         "vmess",
-        "vless"
+        "vless",
+        "trojan"
       ],
-      "hash": "c34bda5d07f3d506",
-      "health": {
-        "status": "online",
-        "latency_ms": 5.7,
-        "ip": "188.114.98.0",
-        "error": null
-      },
-      "server_score": 46.5,
-      "score": 46.5,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 80,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 36
-    },
-    {
-      "protocol": "trojan",
-      "host": "188.114.98.0",
-      "port": 443,
-      "password": "***",
-      "sni": null,
-      "name": " ",
-      "original_uri": "trojan://humanity@188.114.98.0:443?security=tls&amp;sni=www.calmlunch.com&amp;type=ws&amp;host=www.calmlunch.com&amp;path=%2Fassignment#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "2f27923eccf08df3",
-      "health": {
-        "status": "online",
-        "latency_ms": 5.2,
-        "ip": "188.114.98.0",
-        "error": null
-      },
-      "server_score": 46.5,
-      "score": 46.5,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 80,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 37
-    },
-    {
-      "protocol": "trojan",
-      "host": "104.18.32.47",
-      "port": 443,
-      "password": "***",
-      "sni": null,
-      "name": " ",
-      "original_uri": "trojan://humanity@104.18.32.47:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=%2Fassignment#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "b1cb0e2d548794dc",
+      "hash": "200b14b1cd010db6",
       "health": {
         "status": "online",
         "latency_ms": 6.3,
-        "ip": "104.18.32.47",
+        "ip": "45.128.76.242",
         "error": null
       },
-      "server_score": 46.5,
-      "score": 46.5,
+      "server_score": 49.0,
+      "score": 49.0,
       "max_server_score": 60,
       "score_breakdown": {
         "health": 100,
         "protocol": 90,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 80,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 38
-    },
-    {
-      "protocol": "trojan",
-      "host": "sclass-c2.catcat321.com",
-      "port": 20003,
-      "password": "***",
-      "sni": null,
-      "name": " ",
-      "original_uri": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&amp;sni=hk.catxstar.com&amp;fp=chrome&amp;type=tcp&amp;headerType=none#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "4d0df0cb2f5c0a26",
-      "health": {
-        "status": "online",
-        "latency_ms": 32.1,
-        "ip": "157.254.38.210",
-        "error": null
-      },
-      "server_score": 46.5,
-      "score": 46.5,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 80,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 39
-    },
-    {
-      "protocol": "trojan",
-      "host": "172.67.180.92",
-      "port": 443,
-      "password": "***",
-      "sni": null,
-      "name": " ",
-      "original_uri": "trojan://humanity@172.67.180.92:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=%2Fassignment#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "b5ba66d268f4a88f",
-      "health": {
-        "status": "online",
-        "latency_ms": 5.5,
-        "ip": "172.67.180.92",
-        "error": null
-      },
-      "server_score": 46.5,
-      "score": 46.5,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 80,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 40
-    },
-    {
-      "protocol": "trojan",
-      "host": "104.18.32.47",
-      "port": 443,
-      "password": "***",
-      "sni": null,
-      "name": "✅@vmessprotocol",
-      "original_uri": "trojan://humanity@104.18.32.47:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=%2Fassignment#%E2%9C%85%40vmessprotocol",
-      "normalized": true,
-      "source_channel": "VmessProtocol",
-      "source_label": "VMess Protocol",
-      "tags": [
-        "vmess"
-      ],
-      "hash": "bccdbf9e1feeea3c",
-      "health": {
-        "status": "online",
-        "latency_ms": 5.9,
-        "ip": "104.18.32.47",
-        "error": null
-      },
-      "server_score": 46.5,
-      "score": 46.5,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 80,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 41
-    },
-    {
-      "protocol": "trojan",
-      "host": "172.67.180.92",
-      "port": 443,
-      "password": "***",
-      "sni": null,
-      "name": "✅@vmessprotocol",
-      "original_uri": "trojan://humanity@172.67.180.92:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=%2Fassignment#%E2%9C%85%40vmessprotocol",
-      "normalized": true,
-      "source_channel": "VmessProtocol",
-      "source_label": "VMess Protocol",
-      "tags": [
-        "vmess"
-      ],
-      "hash": "cc43f933af5db9f5",
-      "health": {
-        "status": "online",
-        "latency_ms": 5.5,
-        "ip": "172.67.180.92",
-        "error": null
-      },
-      "server_score": 46.5,
-      "score": 46.5,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 100,
-        "protocol": 90,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 80,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 42
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "198.100.154.175",
-      "port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "***",
-      "name": "@ghand_sheken",
-      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5ZHRrc3hoeWRqYmprZzB3@198.100.154.175:8080#%40ghand_sheken",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "19fb278143c5e608",
-      "health": {
-        "status": "online",
-        "latency_ms": 65.9,
-        "ip": "198.100.154.175",
-        "error": null
-      },
-      "server_score": 46.4,
-      "score": 46.4,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 97.6,
-        "protocol": 80,
-        "source": 60,
+        "source": 75,
         "fingerprint": 50,
         "uniqueness": 100,
         "freshness": 70
       },
-      "status": "good",
-      "rank": 43
+      "status": "excellent",
+      "rank": 20
+    },
+    {
+      "protocol": "trojan",
+      "host": "188.114.96.1",
+      "port": 2083,
+      "password": "***",
+      "sni": null,
+      "name": "✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree",
+      "original_uri": "trojan://nzrc4ma4087c1ukr@188.114.96.1:2083?path=%2FWWEiIlL225IiiILl&amp;security=tls&amp;insecure=0&amp;host=dl1.rahetejarat.com&amp;fp=chrome&amp;type=httpupgrade&amp;allowInsecure=0&amp;sni=dl2.rahetejarat.com#%E2%9C%94%EF%B8%8E%F0%9D%90%9C%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%A5%E2%9E%AA%40ConfigV2rayForFree",
+      "normalized": true,
+      "source_channel": "configV2rayForFree",
+      "source_label": "کانفیگ رایگان V2Ray",
+      "tags": [
+        "vmess",
+        "vless",
+        "trojan"
+      ],
+      "hash": "48215b2686e26167",
+      "health": {
+        "status": "online",
+        "latency_ms": 8.4,
+        "ip": "188.114.96.1",
+        "error": null
+      },
+      "server_score": 49.0,
+      "score": 49.0,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 90,
+        "source": 75,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "excellent",
+      "rank": 21
+    },
+    {
+      "protocol": "trojan",
+      "host": "188.114.96.4",
+      "port": 2083,
+      "password": "***",
+      "sni": null,
+      "name": "✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree",
+      "original_uri": "trojan://nzrc4ma4087c1ukr@188.114.96.4:2083?path=%2FWWEiIlL225IiiILl&amp;security=tls&amp;insecure=0&amp;host=dl1.rahetejarat.com&amp;fp=chrome&amp;type=httpupgrade&amp;allowInsecure=0&amp;sni=dl2.rahetejarat.com#%E2%9C%94%EF%B8%8E%F0%9D%90%9C%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%A5%E2%9E%AA%40ConfigV2rayForFree",
+      "normalized": true,
+      "source_channel": "configV2rayForFree",
+      "source_label": "کانفیگ رایگان V2Ray",
+      "tags": [
+        "vmess",
+        "vless",
+        "trojan"
+      ],
+      "hash": "8aba279587ba445d",
+      "health": {
+        "status": "online",
+        "latency_ms": 9.0,
+        "ip": "188.114.96.4",
+        "error": null
+      },
+      "server_score": 49.0,
+      "score": 49.0,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 90,
+        "source": 75,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "excellent",
+      "rank": 22
+    },
+    {
+      "protocol": "trojan",
+      "host": "188.114.96.5",
+      "port": 2083,
+      "password": "***",
+      "sni": null,
+      "name": "✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree",
+      "original_uri": "trojan://nzrc4ma4087c1ukr@188.114.96.5:2083?path=%2FWWEiIlL225IiiILl&amp;security=tls&amp;insecure=0&amp;host=dl1.rahetejarat.com&amp;fp=chrome&amp;type=httpupgrade&amp;allowInsecure=0&amp;sni=dl2.rahetejarat.com#%E2%9C%94%EF%B8%8E%F0%9D%90%9C%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%A5%E2%9E%AA%40ConfigV2rayForFree",
+      "normalized": true,
+      "source_channel": "configV2rayForFree",
+      "source_label": "کانفیگ رایگان V2Ray",
+      "tags": [
+        "vmess",
+        "vless",
+        "trojan"
+      ],
+      "hash": "51f02790b2754253",
+      "health": {
+        "status": "online",
+        "latency_ms": 6.2,
+        "ip": "188.114.96.5",
+        "error": null
+      },
+      "server_score": 49.0,
+      "score": 49.0,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 90,
+        "source": 75,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "excellent",
+      "rank": 23
+    },
+    {
+      "protocol": "vmess",
+      "host": "23.162.200.198",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alter_id": 0,
+      "security": "auto",
+      "network": "tcp",
+      "tls": false,
+      "sni": "",
+      "path": "",
+      "name": "🇨🇦@FreakConfig",
+      "original_uri": "vmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4eo8J+HpkBGcmVha0NvbmZpZyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=#",
+      "normalized": true,
+      "source_channel": "V2rayCollector",
+      "source_label": "V2Ray Collector",
+      "tags": [
+        "vmess",
+        "vless",
+        "trojan"
+      ],
+      "hash": "208cd1dba2f7779e",
+      "health": {
+        "status": "online",
+        "latency_ms": 27.2,
+        "ip": "23.162.200.198",
+        "error": null
+      },
+      "server_score": 48.6,
+      "score": 48.6,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 75,
+        "source": 85,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "excellent",
+      "rank": 24
     },
     {
       "protocol": "vless",
@@ -1699,15 +1003,312 @@
       "hash": "3e97ec67f4716f8f",
       "health": {
         "status": "online",
-        "latency_ms": 196.6,
+        "latency_ms": 129.7,
         "ip": "193.233.246.56",
         "error": null
       },
-      "server_score": 46.3,
-      "score": 46.3,
+      "server_score": 48.2,
+      "score": 48.2,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 77.2,
+        "health": 88.0,
+        "protocol": 95,
+        "source": 85,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "excellent",
+      "rank": 25
+    },
+    {
+      "protocol": "vless",
+      "host": "207.244.243.12",
+      "port": 443,
+      "uuid": "a33f9fb8-51bb-46d0-8d3a-6b54fdc15943",
+      "network": "tcp",
+      "security": "none",
+      "sni": null,
+      "path": null,
+      "name": " ",
+      "original_uri": "vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=www.cloudflare.com&amp;fp=chrome&amp;pbk=7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg&amp;sid=d5f348390b201e86&amp;type=tcp&amp;headerType=none#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "dae36e57fbaf3fdb",
+      "health": {
+        "status": "online",
+        "latency_ms": 26.9,
+        "ip": "207.244.243.12",
+        "error": null
+      },
+      "server_score": 48.1,
+      "score": 48.1,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 95,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "excellent",
+      "rank": 26
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "167.17.64.22",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "***",
+      "name": "Shadowsocks",
+      "original_uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.22:19999#",
+      "normalized": true,
+      "source_channel": "V2rayCollector",
+      "source_label": "V2Ray Collector",
+      "tags": [
+        "vmess",
+        "vless",
+        "trojan"
+      ],
+      "hash": "a1af00a65426ba73",
+      "health": {
+        "status": "online",
+        "latency_ms": 89.5,
+        "ip": "167.17.64.22",
+        "error": null
+      },
+      "server_score": 48.0,
+      "score": 48.0,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 94.1,
+        "protocol": 80,
+        "source": 85,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "excellent",
+      "rank": 27
+    },
+    {
+      "protocol": "trojan",
+      "host": "172.64.152.23",
+      "port": 443,
+      "password": "***",
+      "sni": null,
+      "name": " ",
+      "original_uri": "trojan://humanity@172.64.152.23:443?security=tls&amp;sni=www.calmlunch.com&amp;type=ws&amp;host=www.calmlunch.com&amp;path=%2Fassignment#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "62fdebfec4439857",
+      "health": {
+        "status": "online",
+        "latency_ms": 5.6,
+        "ip": "172.64.152.23",
+        "error": null
+      },
+      "server_score": 47.7,
+      "score": 47.7,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 90,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 28
+    },
+    {
+      "protocol": "trojan",
+      "host": "185.18.250.252",
+      "port": 443,
+      "password": "***",
+      "sni": null,
+      "name": " ",
+      "original_uri": "trojan://humanity@185.18.250.252:443?security=tls&amp;sni=www.calmlunch.com&amp;type=ws&amp;host=www.calmlunch.com&amp;path=%2Fassignment#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "40a8c18a1a21cf40",
+      "health": {
+        "status": "online",
+        "latency_ms": 5.9,
+        "ip": "185.18.250.252",
+        "error": null
+      },
+      "server_score": 47.7,
+      "score": 47.7,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 90,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 29
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "82.38.31.206",
+      "port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "***",
+      "name": "Shadowsocks",
+      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.206:8080#",
+      "normalized": true,
+      "source_channel": "V2rayCollector",
+      "source_label": "V2Ray Collector",
+      "tags": [
+        "vmess",
+        "vless",
+        "trojan"
+      ],
+      "hash": "de017722309a0081",
+      "health": {
+        "status": "online",
+        "latency_ms": 101.9,
+        "ip": "82.38.31.206",
+        "error": null
+      },
+      "server_score": 47.6,
+      "score": 47.6,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 92.2,
+        "protocol": 80,
+        "source": 85,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 30
+    },
+    {
+      "protocol": "trojan",
+      "host": "sclass-b1.catcat321.com",
+      "port": 20027,
+      "password": "***",
+      "sni": null,
+      "name": " ",
+      "original_uri": "trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20027?security=tls&amp;sni=hk.catxstar.com&amp;fp=chrome&amp;type=tcp&amp;headerType=none#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "7fdc48b20def8efe",
+      "health": {
+        "status": "online",
+        "latency_ms": 59.6,
+        "ip": "157.254.38.210",
+        "error": null
+      },
+      "server_score": 47.4,
+      "score": 47.4,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 98.6,
+        "protocol": 90,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 31
+    },
+    {
+      "protocol": "trojan",
+      "host": "sclass-b1.catcat321.com",
+      "port": 20028,
+      "password": "***",
+      "sni": null,
+      "name": " ",
+      "original_uri": "trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20028?security=tls&amp;sni=hk.catxstar.com&amp;fp=chrome&amp;type=tcp&amp;headerType=none#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "f45b33b1202c3eb9",
+      "health": {
+        "status": "online",
+        "latency_ms": 59.6,
+        "ip": "157.254.38.210",
+        "error": null
+      },
+      "server_score": 47.4,
+      "score": 47.4,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 98.6,
+        "protocol": 90,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 32
+    },
+    {
+      "protocol": "vless",
+      "host": "vwc9cdun0x.shopspeedi.ir",
+      "port": 4593,
+      "uuid": "75366015-7a3e-4100-b3bb-01c8e4317c60",
+      "network": "tcp",
+      "security": "none",
+      "sni": null,
+      "path": null,
+      "name": "VLESS",
+      "original_uri": "vless://75366015-7a3e-4100-b3bb-01c8e4317c60@vwc9cdun0x.shopspeedi.ir:4593?encryption=none&amp;security=tls&amp;type=ws&amp;headerType=none&amp;path=%2F&amp;host=Tunde5.pasarguardspeed.ir&amp;sni=Tunde5.pasarguardspeed.ir&amp;fp=chrome#",
+      "normalized": true,
+      "source_channel": "V2rayCollector",
+      "source_label": "V2Ray Collector",
+      "tags": [
+        "vmess",
+        "vless",
+        "trojan"
+      ],
+      "hash": "e72aa496928507e4",
+      "health": {
+        "status": "online",
+        "latency_ms": 166.2,
+        "ip": "94.182.108.151",
+        "error": null
+      },
+      "server_score": 47.2,
+      "score": 47.2,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 82.3,
         "protocol": 95,
         "source": 85,
         "fingerprint": 50,
@@ -1715,7 +1316,666 @@
         "freshness": 70
       },
       "status": "good",
+      "rank": 33
+    },
+    {
+      "protocol": "vless",
+      "host": "9.247.23.186",
+      "port": 443,
+      "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
+      "network": "tcp",
+      "security": "none",
+      "sni": null,
+      "path": null,
+      "name": " ",
+      "original_uri": "vless://3fca127d-f515-4afe-8742-32478fc784e4@9.247.23.186:443?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=crops-video.download&amp;fp=firefox&amp;pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&amp;type=tcp&amp;headerType=none#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "2ed633adeb18d050",
+      "health": {
+        "status": "online",
+        "latency_ms": 86.4,
+        "ip": "9.247.23.186",
+        "error": null
+      },
+      "server_score": 47.2,
+      "score": 47.2,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 94.5,
+        "protocol": 95,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 34
+    },
+    {
+      "protocol": "trojan",
+      "host": "23.247.137.64",
+      "port": 443,
+      "password": "***",
+      "sni": null,
+      "name": "United State Nato",
+      "original_uri": "trojan://3c4e10af98c30972@23.247.137.64:443?mode=gun&amp;security=tls&amp;fp=chrome&amp;type=grpc&amp;serviceName=db&amp;sni=n2.gladns.com#United%20State%20Nato",
+      "normalized": true,
+      "source_channel": "free4allVPN",
+      "source_label": "VPN برای همه",
+      "tags": [
+        "vmess",
+        "trojan"
+      ],
+      "hash": "0aae025777195f03",
+      "health": {
+        "status": "online",
+        "latency_ms": 69.7,
+        "ip": "23.247.137.64",
+        "error": null
+      },
+      "server_score": 47.2,
+      "score": 47.2,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 97.0,
+        "protocol": 90,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 35
+    },
+    {
+      "protocol": "vless",
+      "host": "13.141.51.162",
+      "port": 443,
+      "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+      "network": "tcp",
+      "security": "none",
+      "sni": null,
+      "path": null,
+      "name": " ",
+      "original_uri": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@13.141.51.162:443?encryption=none&amp;security=reality&amp;sni=55661dt.nl9.hopnode.icu&amp;fp=firefox&amp;pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&amp;sid=e1fe01eaac657173&amp;type=tcp&amp;headerType=none#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "d472b9bf36ae4ee7",
+      "health": {
+        "status": "online",
+        "latency_ms": 89.1,
+        "ip": "13.141.51.162",
+        "error": null
+      },
+      "server_score": 47.1,
+      "score": 47.1,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 94.1,
+        "protocol": 95,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 36
+    },
+    {
+      "protocol": "vless",
+      "host": "a7.memqexa.ir",
+      "port": 2087,
+      "uuid": "f090930c-3b67-4caf-d7bf-f1de2de9d34a",
+      "network": "tcp",
+      "security": "none",
+      "sni": null,
+      "path": null,
+      "name": "VLESS",
+      "original_uri": "vless://f090930c-3b67-4caf-d7bf-f1de2de9d34a@a7.memqexa.ir:2087?alpn=h2%2Chttp%2F1.1%2Ch3&amp;encryption=none&amp;extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&amp;fp=chrome&amp;host=a7.memqexa.ir&amp;mode=auto&amp;path=%2FBetForward&amp;pcs=53cc1fbfe99f0f407a9f7438bc1194f1eb6f1118d944e8c896754344f75b9a09&amp;security=tls&amp;sni=a7.memqexa.ir&amp;type=xhttp&amp;x_padding_bytes=100-1000#",
+      "normalized": true,
+      "source_channel": "V2rayCollector",
+      "source_label": "V2Ray Collector",
+      "tags": [
+        "vmess",
+        "vless",
+        "trojan"
+      ],
+      "hash": "bca5bc40af626528",
+      "health": {
+        "status": "online",
+        "latency_ms": 177.3,
+        "ip": "212.80.9.156",
+        "error": null
+      },
+      "server_score": 46.9,
+      "score": 46.9,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 80.5,
+        "protocol": 95,
+        "source": 85,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 37
+    },
+    {
+      "protocol": "vless",
+      "host": "usa3.nfnpx.online",
+      "port": 443,
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "network": "tcp",
+      "security": "none",
+      "sni": null,
+      "path": null,
+      "name": " ",
+      "original_uri": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@usa3.nfnpx.online:443?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=usa3.nfnpx.online&amp;fp=chrome&amp;pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&amp;sid=c47eebaddf019503&amp;type=tcp&amp;headerType=none#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "eca598a6468b1bbf",
+      "health": {
+        "status": "online",
+        "latency_ms": 99.0,
+        "ip": "72.56.41.134",
+        "error": null
+      },
+      "server_score": 46.8,
+      "score": 46.8,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 92.7,
+        "protocol": 95,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 38
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "185.215.132.9",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "***",
+      "name": "@ghand_sheken",
+      "original_uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#%40ghand_sheken",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "e78820ef64570ed1",
+      "health": {
+        "status": "online",
+        "latency_ms": 31.7,
+        "ip": "185.215.132.9",
+        "error": null
+      },
+      "server_score": 46.8,
+      "score": 46.8,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 39
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "198.100.154.175",
+      "port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "***",
+      "name": "@ghand_sheken",
+      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5ZHRrc3hoeWRqYmprZzB3@198.100.154.175:8080#%40ghand_sheken",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "19fb278143c5e608",
+      "health": {
+        "status": "online",
+        "latency_ms": 19.4,
+        "ip": "198.100.154.175",
+        "error": null
+      },
+      "server_score": 46.8,
+      "score": 46.8,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 40
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "138.199.42.68",
+      "port": 8080,
+      "method": "rc4-md5",
+      "password": "***",
+      "name": "🇺🇸24@shadowsockskeys",
+      "original_uri": "ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@138.199.42.68:8080#%F0%9F%87%BA%F0%9F%87%B824%40shadowsockskeys",
+      "normalized": true,
+      "source_channel": "ShadowsocksKeys",
+      "source_label": "Shadowsocks Keys",
+      "tags": [
+        "shadowsocks"
+      ],
+      "hash": "4d60043ce8b83006",
+      "health": {
+        "status": "online",
+        "latency_ms": 25.8,
+        "ip": "138.199.42.68",
+        "error": null
+      },
+      "server_score": 46.8,
+      "score": 46.8,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 41
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "16.8.9.3",
+      "port": 8443,
+      "method": "aes-256-gcm",
+      "password": "***",
+      "name": "🇺🇸 23@shadowsockskeys",
+      "original_uri": "ss://YWVzLTI1Ni1nY206bTEzdVJ6SnM1WWZaWEZrYVBUdXhZZEk4RWUrNG52dmc@16.8.9.3:8443#%F0%9F%87%BA%F0%9F%87%B8%2023%40shadowsockskeys",
+      "normalized": true,
+      "source_channel": "ShadowsocksKeys",
+      "source_label": "Shadowsocks Keys",
+      "tags": [
+        "shadowsocks"
+      ],
+      "hash": "5fd908c98091652b",
+      "health": {
+        "status": "online",
+        "latency_ms": 27.4,
+        "ip": "16.8.9.3",
+        "error": null
+      },
+      "server_score": 46.8,
+      "score": 46.8,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 42
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "151.242.20.27",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "***",
+      "name": "🇲🇽22@shadowsockskeys",
+      "original_uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.20.27:19999#%F0%9F%87%B2%F0%9F%87%BD22%40shadowsockskeys",
+      "normalized": true,
+      "source_channel": "ShadowsocksKeys",
+      "source_label": "Shadowsocks Keys",
+      "tags": [
+        "shadowsocks"
+      ],
+      "hash": "e1fae3563028a85b",
+      "health": {
+        "status": "online",
+        "latency_ms": 52.1,
+        "ip": "151.242.20.27",
+        "error": null
+      },
+      "server_score": 46.7,
+      "score": 46.7,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 99.7,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 43
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "45.43.206.18",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "***",
+      "name": "🇺🇸 22@shadowsockskeys",
+      "original_uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.18:19999#%F0%9F%87%BA%F0%9F%87%B8%2022%40shadowsockskeys",
+      "normalized": true,
+      "source_channel": "ShadowsocksKeys",
+      "source_label": "Shadowsocks Keys",
+      "tags": [
+        "shadowsocks"
+      ],
+      "hash": "2a848870bd322231",
+      "health": {
+        "status": "online",
+        "latency_ms": 58.4,
+        "ip": "45.43.206.18",
+        "error": null
+      },
+      "server_score": 46.6,
+      "score": 46.6,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 98.7,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
       "rank": 44
+    },
+    {
+      "protocol": "vless",
+      "host": "ui2.netlixo.ir",
+      "port": 443,
+      "uuid": "14e1124c-dda5-4b69-8f4e-c1bbed4bc248",
+      "network": "tcp",
+      "security": "none",
+      "sni": null,
+      "path": null,
+      "name": "VLESS",
+      "original_uri": "vless://14e1124c-dda5-4b69-8f4e-c1bbed4bc248@ui2.netlixo.ir:443?encryption=mlkem768x25519plus.native.0rtt.8s16Y5pv7GkQN4cz6WnvpYplktmjsPrEajguNCo6KGw&amp;security=reality&amp;sni=snapp.ir&amp;fp=chrome&amp;pbk=L6qCXsDm9ZF6CWgYZVA49y-eCkCGww7UigfhAiN69HI&amp;sid=06dcf6f23dedd394&amp;spx=%2F5c5d1f18d634dfa&amp;type=tcp&amp;headerType=http&amp;host=play.google.com#",
+      "normalized": true,
+      "source_channel": "V2rayCollector",
+      "source_label": "V2Ray Collector",
+      "tags": [
+        "vmess",
+        "vless",
+        "trojan"
+      ],
+      "hash": "1e094f3fb148147d",
+      "health": {
+        "status": "online",
+        "latency_ms": 191.0,
+        "ip": "213.176.79.168",
+        "error": null
+      },
+      "server_score": 46.5,
+      "score": 46.5,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 78.2,
+        "protocol": 95,
+        "source": 85,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 45
+    },
+    {
+      "protocol": "trojan",
+      "host": "188.114.98.0",
+      "port": 443,
+      "password": "***",
+      "sni": null,
+      "name": " ",
+      "original_uri": "trojan://humanity@188.114.98.0:443?security=tls&amp;sni=www.calmlunch.com&amp;type=ws&amp;host=www.calmlunch.com&amp;path=%2Fassignment#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "2f27923eccf08df3",
+      "health": {
+        "status": "online",
+        "latency_ms": 6.2,
+        "ip": "188.114.98.0",
+        "error": null
+      },
+      "server_score": 46.5,
+      "score": 46.5,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 90,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 80,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 46
+    },
+    {
+      "protocol": "trojan",
+      "host": "104.18.32.47",
+      "port": 443,
+      "password": "***",
+      "sni": null,
+      "name": " ",
+      "original_uri": "trojan://humanity@104.18.32.47:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=%2Fassignment#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "b1cb0e2d548794dc",
+      "health": {
+        "status": "online",
+        "latency_ms": 5.7,
+        "ip": "104.18.32.47",
+        "error": null
+      },
+      "server_score": 46.5,
+      "score": 46.5,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 90,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 80,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 47
+    },
+    {
+      "protocol": "trojan",
+      "host": "172.67.180.92",
+      "port": 443,
+      "password": "***",
+      "sni": null,
+      "name": " ",
+      "original_uri": "trojan://humanity@172.67.180.92:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=%2Fassignment#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "b5ba66d268f4a88f",
+      "health": {
+        "status": "online",
+        "latency_ms": 6.7,
+        "ip": "172.67.180.92",
+        "error": null
+      },
+      "server_score": 46.5,
+      "score": 46.5,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 90,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 80,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 48
+    },
+    {
+      "protocol": "trojan",
+      "host": "188.114.98.0",
+      "port": 443,
+      "password": "***",
+      "sni": null,
+      "name": " ",
+      "original_uri": "trojan://humanity@188.114.98.0:443?security=tls&amp;sni=www.creationlong.org&amp;type=ws&amp;host=www.creationlong.org&amp;path=%2Fassignment#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "c34bda5d07f3d506",
+      "health": {
+        "status": "online",
+        "latency_ms": 5.4,
+        "ip": "188.114.98.0",
+        "error": null
+      },
+      "server_score": 46.5,
+      "score": 46.5,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 90,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 80,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 49
+    },
+    {
+      "protocol": "trojan",
+      "host": "104.18.32.47",
+      "port": 443,
+      "password": "***",
+      "sni": null,
+      "name": "✅@vmessprotocol",
+      "original_uri": "trojan://humanity@104.18.32.47:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=%2Fassignment#%E2%9C%85%40vmessprotocol",
+      "normalized": true,
+      "source_channel": "VmessProtocol",
+      "source_label": "VMess Protocol",
+      "tags": [
+        "vmess"
+      ],
+      "hash": "bccdbf9e1feeea3c",
+      "health": {
+        "status": "online",
+        "latency_ms": 6.0,
+        "ip": "104.18.32.47",
+        "error": null
+      },
+      "server_score": 46.5,
+      "score": 46.5,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 90,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 80,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 50
+    },
+    {
+      "protocol": "trojan",
+      "host": "172.67.180.92",
+      "port": 443,
+      "password": "***",
+      "sni": null,
+      "name": "✅@vmessprotocol",
+      "original_uri": "trojan://humanity@172.67.180.92:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=%2Fassignment#%E2%9C%85%40vmessprotocol",
+      "normalized": true,
+      "source_channel": "VmessProtocol",
+      "source_label": "VMess Protocol",
+      "tags": [
+        "vmess"
+      ],
+      "hash": "cc43f933af5db9f5",
+      "health": {
+        "status": "online",
+        "latency_ms": 5.4,
+        "ip": "172.67.180.92",
+        "error": null
+      },
+      "server_score": 46.5,
+      "score": 46.5,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 100,
+        "protocol": 90,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 80,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 51
     },
     {
       "protocol": "vmess",
@@ -1740,15 +2000,15 @@
       "hash": "166d875922789947",
       "health": {
         "status": "online",
-        "latency_ms": 56.6,
+        "latency_ms": 27.5,
         "ip": "134.195.196.211",
         "error": null
       },
-      "server_score": 46.2,
-      "score": 46.2,
+      "server_score": 46.4,
+      "score": 46.4,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 99.0,
+        "health": 100,
         "protocol": 75,
         "source": 60,
         "fingerprint": 50,
@@ -1756,44 +2016,7 @@
         "freshness": 70
       },
       "status": "good",
-      "rank": 45
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "82.38.31.194",
-      "port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "***",
-      "name": "Shadowsocks",
-      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.194:8080#",
-      "normalized": true,
-      "source_channel": "V2rayCollector",
-      "source_label": "V2Ray Collector",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "01b77041ad380e65",
-      "health": {
-        "status": "online",
-        "latency_ms": 155.3,
-        "ip": "82.38.31.194",
-        "error": null
-      },
-      "server_score": 46.2,
-      "score": 46.2,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 84.1,
-        "protocol": 80,
-        "source": 85,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 46
+      "rank": 52
     },
     {
       "protocol": "vmess",
@@ -1818,15 +2041,15 @@
       "hash": "7936bf34301f811c",
       "health": {
         "status": "online",
-        "latency_ms": 60.2,
+        "latency_ms": 5.8,
         "ip": "67.220.95.3",
         "error": null
       },
-      "server_score": 46.1,
-      "score": 46.1,
+      "server_score": 46.4,
+      "score": 46.4,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 98.5,
+        "health": 100,
         "protocol": 75,
         "source": 60,
         "fingerprint": 50,
@@ -1834,154 +2057,7 @@
         "freshness": 70
       },
       "status": "good",
-      "rank": 47
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "138.199.42.68",
-      "port": 8080,
-      "method": "rc4-md5",
-      "password": "***",
-      "name": "🇺🇸24@shadowsockskeys",
-      "original_uri": "ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@138.199.42.68:8080#%F0%9F%87%BA%F0%9F%87%B824%40shadowsockskeys",
-      "normalized": true,
-      "source_channel": "ShadowsocksKeys",
-      "source_label": "Shadowsocks Keys",
-      "tags": [
-        "shadowsocks"
-      ],
-      "hash": "4d60043ce8b83006",
-      "health": {
-        "status": "online",
-        "latency_ms": 77.5,
-        "ip": "138.199.42.68",
-        "error": null
-      },
-      "server_score": 46.1,
-      "score": 46.1,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 95.9,
-        "protocol": 80,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 48
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "16.8.9.3",
-      "port": 8443,
-      "method": "aes-256-gcm",
-      "password": "***",
-      "name": "🇺🇸 23@shadowsockskeys",
-      "original_uri": "ss://YWVzLTI1Ni1nY206bTEzdVJ6SnM1WWZaWEZrYVBUdXhZZEk4RWUrNG52dmc@16.8.9.3:8443#%F0%9F%87%BA%F0%9F%87%B8%2023%40shadowsockskeys",
-      "normalized": true,
-      "source_channel": "ShadowsocksKeys",
-      "source_label": "Shadowsocks Keys",
-      "tags": [
-        "shadowsocks"
-      ],
-      "hash": "5fd908c98091652b",
-      "health": {
-        "status": "online",
-        "latency_ms": 80.3,
-        "ip": "16.8.9.3",
-        "error": null
-      },
-      "server_score": 46.0,
-      "score": 46.0,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 95.5,
-        "protocol": 80,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 49
-    },
-    {
-      "protocol": "vmess",
-      "host": "107.172.18.132",
-      "port": 52080,
-      "uuid": "2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59",
-      "alter_id": 0,
-      "security": "auto",
-      "network": "tcp",
-      "tls": false,
-      "sni": "",
-      "path": "/3x",
-      "name": "VMess",
-      "original_uri": "vmess://eyJhZGQiOiIxMDcuMTcyLjE4LjEzMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiIyY2VkZGM2OS0wZjFhLTQ0YjItYjdiMy1mZDY2NzRjM2ZjNTkiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLzN4IiwicGNzIjoiIiwicG9ydCI6IjUyMDgwIiwicHMiOiIiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Imh0dHAiLCJ2IjoiMiIsInZjbiI6IiJ9",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "72df1c4de78183ea",
-      "health": {
-        "status": "online",
-        "latency_ms": 66.7,
-        "ip": "107.172.18.132",
-        "error": null
-      },
-      "server_score": 45.9,
-      "score": 45.9,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 97.5,
-        "protocol": 75,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 50
-    },
-    {
-      "protocol": "trojan",
-      "host": "kuame.missionsec.us",
-      "port": 443,
-      "password": "***",
-      "sni": null,
-      "name": "Japan Klayer LLC",
-      "original_uri": "trojan://FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D@kuame.missionsec.us:443?security=tls&amp;headerType=none&amp;type=tcp&amp;sni=kuame.missionsec.us#Japan%20Klayer%20LLC",
-      "normalized": true,
-      "source_channel": "free4allVPN",
-      "source_label": "VPN برای همه",
-      "tags": [
-        "vmess",
-        "trojan"
-      ],
-      "hash": "1e2cd0468652521d",
-      "health": {
-        "status": "online",
-        "latency_ms": 115.3,
-        "ip": "93.93.246.88",
-        "error": null
-      },
-      "server_score": 45.9,
-      "score": 45.9,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 90.2,
-        "protocol": 90,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 51
+      "rank": 53
     },
     {
       "protocol": "vmess",
@@ -2006,94 +2082,16 @@
       "hash": "517b940699e485cb",
       "health": {
         "status": "online",
-        "latency_ms": 72.9,
+        "latency_ms": 27.0,
         "ip": "38.91.107.49",
         "error": null
       },
-      "server_score": 45.7,
-      "score": 45.7,
+      "server_score": 46.4,
+      "score": 46.4,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 96.6,
+        "health": 100,
         "protocol": 75,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 52
-    },
-    {
-      "protocol": "vless",
-      "host": "usa3.nfnpx.online",
-      "port": 443,
-      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
-      "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": null,
-      "name": " ",
-      "original_uri": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@usa3.nfnpx.online:443?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=usa3.nfnpx.online&amp;fp=chrome&amp;pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&amp;sid=c47eebaddf019503&amp;type=tcp&amp;headerType=none#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "eca598a6468b1bbf",
-      "health": {
-        "status": "online",
-        "latency_ms": 138.9,
-        "ip": "72.56.41.134",
-        "error": null
-      },
-      "server_score": 45.7,
-      "score": 45.7,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 86.7,
-        "protocol": 95,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 53
-    },
-    {
-      "protocol": "vless",
-      "host": "13.141.51.162",
-      "port": 443,
-      "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
-      "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": null,
-      "name": " ",
-      "original_uri": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@13.141.51.162:443?encryption=none&amp;security=reality&amp;sni=55661dt.nl9.hopnode.icu&amp;fp=firefox&amp;pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&amp;sid=e1fe01eaac657173&amp;type=tcp&amp;headerType=none#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "d472b9bf36ae4ee7",
-      "health": {
-        "status": "online",
-        "latency_ms": 141.2,
-        "ip": "13.141.51.162",
-        "error": null
-      },
-      "server_score": 45.7,
-      "score": 45.7,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 86.3,
-        "protocol": 95,
         "source": 60,
         "fingerprint": 50,
         "uniqueness": 100,
@@ -2103,16 +2101,18 @@
       "rank": 54
     },
     {
-      "protocol": "vless",
-      "host": "9.247.23.186",
-      "port": 443,
-      "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
+      "protocol": "vmess",
+      "host": "107.172.18.132",
+      "port": 52080,
+      "uuid": "2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59",
+      "alter_id": 0,
+      "security": "auto",
       "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": null,
-      "name": " ",
-      "original_uri": "vless://3fca127d-f515-4afe-8742-32478fc784e4@9.247.23.186:443?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=crops-video.download&amp;fp=firefox&amp;pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&amp;type=tcp&amp;headerType=none#%20",
+      "tls": false,
+      "sni": "",
+      "path": "/3x",
+      "name": "VMess",
+      "original_uri": "vmess://eyJhZGQiOiIxMDcuMTcyLjE4LjEzMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiIyY2VkZGM2OS0wZjFhLTQ0YjItYjdiMy1mZDY2NzRjM2ZjNTkiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLzN4IiwicGNzIjoiIiwicG9ydCI6IjUyMDgwIiwicHMiOiIiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Imh0dHAiLCJ2IjoiMiIsInZjbiI6IiJ9",
       "normalized": true,
       "source_channel": "v2ray_configs_pool",
       "source_label": "استخر کانفیگ V2Ray",
@@ -2120,19 +2120,19 @@
         "vmess",
         "vless"
       ],
-      "hash": "2ed633adeb18d050",
+      "hash": "72df1c4de78183ea",
       "health": {
         "status": "online",
-        "latency_ms": 144.9,
-        "ip": "9.247.23.186",
+        "latency_ms": 27.6,
+        "ip": "107.172.18.132",
         "error": null
       },
-      "server_score": 45.6,
-      "score": 45.6,
+      "server_score": 46.4,
+      "score": 46.4,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 85.8,
-        "protocol": 95,
+        "health": 100,
+        "protocol": 75,
         "source": 60,
         "fingerprint": 50,
         "uniqueness": 100,
@@ -2140,221 +2140,6 @@
       },
       "status": "good",
       "rank": 55
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "82.38.31.214",
-      "port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "***",
-      "name": "Shadowsocks",
-      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.214:8080#",
-      "normalized": true,
-      "source_channel": "V2rayCollector",
-      "source_label": "V2Ray Collector",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "f6d455fc7cd26f55",
-      "health": {
-        "status": "online",
-        "latency_ms": 155.5,
-        "ip": "82.38.31.214",
-        "error": null
-      },
-      "server_score": 45.0,
-      "score": 45.0,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 84.1,
-        "protocol": 80,
-        "source": 85,
-        "fingerprint": 50,
-        "uniqueness": 80,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 56
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "141.98.101.182",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "***",
-      "name": "United Kingdom M247",
-      "original_uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M%3D@141.98.101.182:443#United%20Kingdom%20M247",
-      "normalized": true,
-      "source_channel": "free4allVPN",
-      "source_label": "VPN برای همه",
-      "tags": [
-        "vmess",
-        "trojan"
-      ],
-      "hash": "ae7d3ea588212ff6",
-      "health": {
-        "status": "online",
-        "latency_ms": 138.7,
-        "ip": "141.98.101.182",
-        "error": null
-      },
-      "server_score": 44.4,
-      "score": 44.4,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 86.7,
-        "protocol": 80,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 57
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "198.244.201.129",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "***",
-      "name": "@ghand_sheken",
-      "original_uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.201.129:19999#%40ghand_sheken",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "ef630a0c5e94a482",
-      "health": {
-        "status": "online",
-        "latency_ms": 141.3,
-        "ip": "198.244.201.129",
-        "error": null
-      },
-      "server_score": 44.3,
-      "score": 44.3,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 86.3,
-        "protocol": 80,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 58
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "108.132.9.181",
-      "port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "***",
-      "name": "🇩🇪25@shadowsockskeys",
-      "original_uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6eVJHSmh3a01BaWgzbGM0VXFyUHJFeDV0THg2RkdHSFJYeXZReTNWYytQTT0@108.132.9.181:443#%F0%9F%87%A9%F0%9F%87%AA25%40shadowsockskeys",
-      "normalized": true,
-      "source_channel": "ShadowsocksKeys",
-      "source_label": "Shadowsocks Keys",
-      "tags": [
-        "shadowsocks"
-      ],
-      "hash": "0aeb054d6d1083eb",
-      "health": {
-        "status": "online",
-        "latency_ms": 144.6,
-        "ip": "108.132.9.181",
-        "error": null
-      },
-      "server_score": 44.2,
-      "score": 44.2,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 85.8,
-        "protocol": 80,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 59
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "82.38.31.182",
-      "port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "***",
-      "name": " ",
-      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.182:8080#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "52dccf926cb447c3",
-      "health": {
-        "status": "online",
-        "latency_ms": 148.8,
-        "ip": "82.38.31.182",
-        "error": null
-      },
-      "server_score": 44.1,
-      "score": 44.1,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 85.2,
-        "protocol": 80,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 60
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "169.150.210.233",
-      "port": 8080,
-      "method": "rc4-md5",
-      "password": "***",
-      "name": "🇩🇪 25@shadowsockskeys",
-      "original_uri": "ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@169.150.210.233:8080#%F0%9F%87%A9%F0%9F%87%AA%2025%40shadowsockskeys",
-      "normalized": true,
-      "source_channel": "ShadowsocksKeys",
-      "source_label": "Shadowsocks Keys",
-      "tags": [
-        "shadowsocks"
-      ],
-      "hash": "ce34985434b6b751",
-      "health": {
-        "status": "online",
-        "latency_ms": 150.8,
-        "ip": "169.150.210.233",
-        "error": null
-      },
-      "server_score": 44.1,
-      "score": 44.1,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 84.9,
-        "protocol": 80,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 61
     },
     {
       "protocol": "vless",
@@ -2377,15 +2162,15 @@
       "hash": "4531e4d670298073",
       "health": {
         "status": "online",
-        "latency_ms": 199.1,
+        "latency_ms": 121.2,
         "ip": "82.24.145.200",
         "error": null
       },
-      "server_score": 44.0,
-      "score": 44.0,
+      "server_score": 46.2,
+      "score": 46.2,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 76.8,
+        "health": 89.3,
         "protocol": 95,
         "source": 60,
         "fingerprint": 50,
@@ -2393,16 +2178,16 @@
         "freshness": 70
       },
       "status": "good",
-      "rank": 62
+      "rank": 56
     },
     {
-      "protocol": "shadowsocks",
-      "host": "82.38.31.191",
-      "port": 8080,
-      "method": "chacha20-ietf-poly1305",
+      "protocol": "trojan",
+      "host": "sclass-c2.catcat321.com",
+      "port": 20003,
       "password": "***",
+      "sni": null,
       "name": " ",
-      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.191:8080#%20",
+      "original_uri": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&amp;sni=hk.catxstar.com&amp;fp=chrome&amp;type=tcp&amp;headerType=none#%20",
       "normalized": true,
       "source_channel": "v2ray_configs_pool",
       "source_label": "استخر کانفیگ V2Ray",
@@ -2410,18 +2195,90 @@
         "vmess",
         "vless"
       ],
-      "hash": "618c70f280f147f5",
+      "hash": "4d0df0cb2f5c0a26",
       "health": {
         "status": "online",
-        "latency_ms": 154.7,
-        "ip": "82.38.31.191",
+        "latency_ms": 59.4,
+        "ip": "157.254.38.210",
         "error": null
       },
-      "server_score": 44.0,
-      "score": 44.0,
+      "server_score": 46.2,
+      "score": 46.2,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 84.2,
+        "health": 98.6,
+        "protocol": 90,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 80,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 57
+    },
+    {
+      "protocol": "trojan",
+      "host": "sclass-c2.catcat321.com",
+      "port": 20003,
+      "password": "***",
+      "sni": null,
+      "name": " ",
+      "original_uri": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&amp;insecure=0&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;allowInsecure=0&amp;sni=hk.catxstar.com#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "58a76a00442108e9",
+      "health": {
+        "status": "online",
+        "latency_ms": 61.0,
+        "ip": "157.254.38.210",
+        "error": null
+      },
+      "server_score": 46.2,
+      "score": 46.2,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 98.3,
+        "protocol": 90,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 80,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 58
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "141.98.101.182",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "***",
+      "name": "United Kingdom M247",
+      "original_uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M%3D@141.98.101.182:443#United%20Kingdom%20M247",
+      "normalized": true,
+      "source_channel": "free4allVPN",
+      "source_label": "VPN برای همه",
+      "tags": [
+        "vmess",
+        "trojan"
+      ],
+      "hash": "ae7d3ea588212ff6",
+      "health": {
+        "status": "online",
+        "latency_ms": 85.6,
+        "ip": "141.98.101.182",
+        "error": null
+      },
+      "server_score": 45.8,
+      "score": 45.8,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 94.7,
         "protocol": 80,
         "source": 60,
         "fingerprint": 50,
@@ -2429,34 +2286,34 @@
         "freshness": 70
       },
       "status": "good",
-      "rank": 63
+      "rank": 59
     },
     {
       "protocol": "shadowsocks",
-      "host": "13.211.199.210",
-      "port": 18173,
-      "method": "chacha20-ietf-poly1305",
+      "host": "79.127.134.247",
+      "port": 19999,
+      "method": "aes-256-gcm",
       "password": "***",
-      "name": "🇦🇺 22@shadowsockskeys",
-      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpyb1JSc2VNOExOOEVBOWM2ejJ5V2pp@13.211.199.210:18173#%F0%9F%87%A6%F0%9F%87%BA%2022%40shadowsockskeys",
+      "name": "🇫🇷 23@shadowsockskeys",
+      "original_uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.134.247:19999#%F0%9F%87%AB%F0%9F%87%B7%2023%40shadowsockskeys",
       "normalized": true,
       "source_channel": "ShadowsocksKeys",
       "source_label": "Shadowsocks Keys",
       "tags": [
         "shadowsocks"
       ],
-      "hash": "351b3e8790bb53ad",
+      "hash": "cf47c535fcc8166c",
       "health": {
         "status": "online",
-        "latency_ms": 153.9,
-        "ip": "13.211.199.210",
+        "latency_ms": 88.3,
+        "ip": "79.127.134.247",
         "error": null
       },
-      "server_score": 44.0,
-      "score": 44.0,
+      "server_score": 45.8,
+      "score": 45.8,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 84.3,
+        "health": 94.3,
         "protocol": 80,
         "source": 60,
         "fingerprint": 50,
@@ -2464,7 +2321,7 @@
         "freshness": 70
       },
       "status": "good",
-      "rank": 64
+      "rank": 60
     },
     {
       "protocol": "vless",
@@ -2487,16 +2344,159 @@
       "hash": "911a23857209b6ad",
       "health": {
         "status": "online",
-        "latency_ms": 200.9,
+        "latency_ms": 145.3,
         "ip": "196.196.148.85",
         "error": null
       },
-      "server_score": 43.9,
-      "score": 43.9,
+      "server_score": 45.6,
+      "score": 45.6,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 76.5,
+        "health": 85.7,
         "protocol": 95,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 61
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "54.195.132.67",
+      "port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "***",
+      "name": "🇩🇪 25 @shadowsockskeys",
+      "original_uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6VnVPZ1dxVTJhOEV3MFc4VndUVnpYQy9nZXZWa1pLZHpIeFhtRW5mckM0WT0@54.195.132.67:443#%F0%9F%87%A9%F0%9F%87%AA%2025%20%40shadowsockskeys",
+      "normalized": true,
+      "source_channel": "ShadowsocksKeys",
+      "source_label": "Shadowsocks Keys",
+      "tags": [
+        "shadowsocks"
+      ],
+      "hash": "fd70263d5183bf38",
+      "health": {
+        "status": "online",
+        "latency_ms": 93.5,
+        "ip": "54.195.132.67",
+        "error": null
+      },
+      "server_score": 45.6,
+      "score": 45.6,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 93.5,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 62
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "82.38.31.205",
+      "port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "***",
+      "name": "Netherlands Greenhost",
+      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#Netherlands%20Greenhost",
+      "normalized": true,
+      "source_channel": "free4allVPN",
+      "source_label": "VPN برای همه",
+      "tags": [
+        "vmess",
+        "trojan"
+      ],
+      "hash": "25fc90e8b206177e",
+      "health": {
+        "status": "online",
+        "latency_ms": 98.5,
+        "ip": "82.38.31.205",
+        "error": null
+      },
+      "server_score": 45.5,
+      "score": 45.5,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 92.7,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 63
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "82.38.31.182",
+      "port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "***",
+      "name": " ",
+      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.182:8080#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "52dccf926cb447c3",
+      "health": {
+        "status": "online",
+        "latency_ms": 101.2,
+        "ip": "82.38.31.182",
+        "error": null
+      },
+      "server_score": 45.4,
+      "score": 45.4,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 92.3,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 64
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "82.38.31.214",
+      "port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "***",
+      "name": " ",
+      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.214:8080#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "f74ea5b8de167e44",
+      "health": {
+        "status": "online",
+        "latency_ms": 102.0,
+        "ip": "82.38.31.214",
+        "error": null
+      },
+      "server_score": 45.4,
+      "score": 45.4,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 92.2,
+        "protocol": 80,
         "source": 60,
         "fingerprint": 50,
         "uniqueness": 100,
@@ -2507,12 +2507,12 @@
     },
     {
       "protocol": "shadowsocks",
-      "host": "82.38.31.213",
+      "host": "82.38.31.191",
       "port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "***",
       "name": " ",
-      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.213:8080#%20",
+      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.191:8080#%20",
       "normalized": true,
       "source_channel": "v2ray_configs_pool",
       "source_label": "استخر کانفیگ V2Ray",
@@ -2520,18 +2520,18 @@
         "vmess",
         "vless"
       ],
-      "hash": "d7a48fb3279de64e",
+      "hash": "618c70f280f147f5",
       "health": {
         "status": "online",
-        "latency_ms": 157.3,
-        "ip": "82.38.31.213",
+        "latency_ms": 101.1,
+        "ip": "82.38.31.191",
         "error": null
       },
-      "server_score": 43.9,
-      "score": 43.9,
+      "server_score": 45.4,
+      "score": 45.4,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 83.8,
+        "health": 92.3,
         "protocol": 80,
         "source": 60,
         "fingerprint": 50,
@@ -2559,15 +2559,15 @@
       "hash": "23d18dfc76689ecf",
       "health": {
         "status": "online",
-        "latency_ms": 155.4,
+        "latency_ms": 102.4,
         "ip": "82.38.31.212",
         "error": null
       },
-      "server_score": 43.9,
-      "score": 43.9,
+      "server_score": 45.4,
+      "score": 45.4,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 84.1,
+        "health": 92.1,
         "protocol": 80,
         "source": 60,
         "fingerprint": 50,
@@ -2579,30 +2579,31 @@
     },
     {
       "protocol": "shadowsocks",
-      "host": "8.211.10.54",
-      "port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
+      "host": "82.38.31.213",
+      "port": 8080,
+      "method": "chacha20-ietf-poly1305",
       "password": "***",
-      "name": "🇩🇪 25@shadowsockskeys",
-      "original_uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.10.54:443#%F0%9F%87%A9%F0%9F%87%AA%2025%40shadowsockskeys",
+      "name": " ",
+      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.213:8080#%20",
       "normalized": true,
-      "source_channel": "ShadowsocksKeys",
-      "source_label": "Shadowsocks Keys",
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
       "tags": [
-        "shadowsocks"
+        "vmess",
+        "vless"
       ],
-      "hash": "1794e1b5ff0c531b",
+      "hash": "d7a48fb3279de64e",
       "health": {
         "status": "online",
-        "latency_ms": 155.2,
-        "ip": "8.211.10.54",
+        "latency_ms": 104.7,
+        "ip": "82.38.31.213",
         "error": null
       },
-      "server_score": 43.9,
-      "score": 43.9,
+      "server_score": 45.3,
+      "score": 45.3,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 84.1,
+        "health": 91.8,
         "protocol": 80,
         "source": 60,
         "fingerprint": 50,
@@ -2611,187 +2612,6 @@
       },
       "status": "good",
       "rank": 68
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "82.38.31.205",
-      "port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "***",
-      "name": "Netherlands Greenhost",
-      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#Netherlands%20Greenhost",
-      "normalized": true,
-      "source_channel": "free4allVPN",
-      "source_label": "VPN برای همه",
-      "tags": [
-        "vmess",
-        "trojan"
-      ],
-      "hash": "25fc90e8b206177e",
-      "health": {
-        "status": "online",
-        "latency_ms": 158.8,
-        "ip": "82.38.31.205",
-        "error": null
-      },
-      "server_score": 43.8,
-      "score": 43.8,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 83.5,
-        "protocol": 80,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 69
-    },
-    {
-      "protocol": "vless",
-      "host": "a7.memqexa.ir",
-      "port": 2087,
-      "uuid": "f090930c-3b67-4caf-d7bf-f1de2de9d34a",
-      "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": null,
-      "name": "VLESS",
-      "original_uri": "vless://f090930c-3b67-4caf-d7bf-f1de2de9d34a@a7.memqexa.ir:2087?alpn=h2%2Chttp%2F1.1%2Ch3&amp;encryption=none&amp;extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&amp;fp=chrome&amp;host=a7.memqexa.ir&amp;mode=auto&amp;path=%2FBetForward&amp;pcs=53cc1fbfe99f0f407a9f7438bc1194f1eb6f1118d944e8c896754344f75b9a09&amp;security=tls&amp;sni=a7.memqexa.ir&amp;type=xhttp&amp;x_padding_bytes=100-1000#",
-      "normalized": true,
-      "source_channel": "V2rayCollector",
-      "source_label": "V2Ray Collector",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "bca5bc40af626528",
-      "health": {
-        "status": "online",
-        "latency_ms": 241.7,
-        "ip": "212.80.9.156",
-        "error": null
-      },
-      "server_score": 43.7,
-      "score": 43.7,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 69.7,
-        "protocol": 95,
-        "source": 85,
-        "fingerprint": 50,
-        "uniqueness": 80,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 70
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "18.139.206.83",
-      "port": 60626,
-      "method": "chacha20-ietf-poly1305",
-      "password": "***",
-      "name": "🇸🇬 23@shadowsockskeys",
-      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOeEVEejZRVThIaFV2T1ZQaXB5amV4@18.139.206.83:60626#%F0%9F%87%B8%F0%9F%87%AC%2023%40shadowsockskeys",
-      "normalized": true,
-      "source_channel": "ShadowsocksKeys",
-      "source_label": "Shadowsocks Keys",
-      "tags": [
-        "shadowsocks"
-      ],
-      "hash": "597444acf65f8e05",
-      "health": {
-        "status": "online",
-        "latency_ms": 162.4,
-        "ip": "18.139.206.83",
-        "error": null
-      },
-      "server_score": 43.7,
-      "score": 43.7,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 82.9,
-        "protocol": 80,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 71
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "158.173.18.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "***",
-      "name": "🇦🇺 21@shadowsockskeys",
-      "original_uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.9:19999#%F0%9F%87%A6%F0%9F%87%BA%2021%40shadowsockskeys",
-      "normalized": true,
-      "source_channel": "ShadowsocksKeys",
-      "source_label": "Shadowsocks Keys",
-      "tags": [
-        "shadowsocks"
-      ],
-      "hash": "0b93fb93e62b3b54",
-      "health": {
-        "status": "online",
-        "latency_ms": 164.5,
-        "ip": "158.173.18.9",
-        "error": null
-      },
-      "server_score": 43.7,
-      "score": 43.7,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 82.6,
-        "protocol": 80,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 72
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "79.127.134.247",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "***",
-      "name": "🇫🇷 23@shadowsockskeys",
-      "original_uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.134.247:19999#%F0%9F%87%AB%F0%9F%87%B7%2023%40shadowsockskeys",
-      "normalized": true,
-      "source_channel": "ShadowsocksKeys",
-      "source_label": "Shadowsocks Keys",
-      "tags": [
-        "shadowsocks"
-      ],
-      "hash": "cf47c535fcc8166c",
-      "health": {
-        "status": "online",
-        "latency_ms": 166.2,
-        "ip": "79.127.134.247",
-        "error": null
-      },
-      "server_score": 43.6,
-      "score": 43.6,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 82.3,
-        "protocol": 80,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 73
     },
     {
       "protocol": "shadowsocks",
@@ -2810,15 +2630,191 @@
       "hash": "03c957faed02a307",
       "health": {
         "status": "online",
-        "latency_ms": 172.8,
+        "latency_ms": 110.8,
         "ip": "138.199.55.226",
         "error": null
       },
-      "server_score": 43.4,
-      "score": 43.4,
+      "server_score": 45.2,
+      "score": 45.2,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 81.2,
+        "health": 90.9,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 69
+    },
+    {
+      "protocol": "trojan",
+      "host": "kuame.missionsec.us",
+      "port": 443,
+      "password": "***",
+      "sni": null,
+      "name": "Japan Klayer LLC",
+      "original_uri": "trojan://FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D@kuame.missionsec.us:443?security=tls&amp;headerType=none&amp;type=tcp&amp;sni=kuame.missionsec.us#Japan%20Klayer%20LLC",
+      "normalized": true,
+      "source_channel": "free4allVPN",
+      "source_label": "VPN برای همه",
+      "tags": [
+        "vmess",
+        "trojan"
+      ],
+      "hash": "1e2cd0468652521d",
+      "health": {
+        "status": "online",
+        "latency_ms": 159.7,
+        "ip": "93.93.246.88",
+        "error": null
+      },
+      "server_score": 44.7,
+      "score": 44.7,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 83.4,
+        "protocol": 90,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 70
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "169.150.210.233",
+      "port": 8080,
+      "method": "rc4-md5",
+      "password": "***",
+      "name": "🇩🇪 24 @shadowsockskeys",
+      "original_uri": "ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@169.150.210.233:8080#%F0%9F%87%A9%F0%9F%87%AA%2024%20%40shadowsockskeys",
+      "normalized": true,
+      "source_channel": "ShadowsocksKeys",
+      "source_label": "Shadowsocks Keys",
+      "tags": [
+        "shadowsocks"
+      ],
+      "hash": "e0339cdb8b4dc471",
+      "health": {
+        "status": "online",
+        "latency_ms": 90.0,
+        "ip": "169.150.210.233",
+        "error": null
+      },
+      "server_score": 44.5,
+      "score": 44.5,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 94.0,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 80,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 71
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "169.150.210.233",
+      "port": 8080,
+      "method": "rc4-md5",
+      "password": "***",
+      "name": "🇩🇪 25@shadowsockskeys",
+      "original_uri": "ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@169.150.210.233:8080#%F0%9F%87%A9%F0%9F%87%AA%2025%40shadowsockskeys",
+      "normalized": true,
+      "source_channel": "ShadowsocksKeys",
+      "source_label": "Shadowsocks Keys",
+      "tags": [
+        "shadowsocks"
+      ],
+      "hash": "ce34985434b6b751",
+      "health": {
+        "status": "online",
+        "latency_ms": 90.3,
+        "ip": "169.150.210.233",
+        "error": null
+      },
+      "server_score": 44.5,
+      "score": 44.5,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 94.0,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 80,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 72
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "158.173.18.9",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "***",
+      "name": "🇦🇺 21@shadowsockskeys",
+      "original_uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.9:19999#%F0%9F%87%A6%F0%9F%87%BA%2021%40shadowsockskeys",
+      "normalized": true,
+      "source_channel": "ShadowsocksKeys",
+      "source_label": "Shadowsocks Keys",
+      "tags": [
+        "shadowsocks"
+      ],
+      "hash": "0b93fb93e62b3b54",
+      "health": {
+        "status": "online",
+        "latency_ms": 185.3,
+        "ip": "158.173.18.9",
+        "error": null
+      },
+      "server_score": 43.0,
+      "score": 43.0,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 79.1,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "good",
+      "rank": 73
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "13.211.199.210",
+      "port": 18173,
+      "method": "chacha20-ietf-poly1305",
+      "password": "***",
+      "name": "🇦🇺 22@shadowsockskeys",
+      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpyb1JSc2VNOExOOEVBOWM2ejJ5V2pp@13.211.199.210:18173#%F0%9F%87%A6%F0%9F%87%BA%2022%40shadowsockskeys",
+      "normalized": true,
+      "source_channel": "ShadowsocksKeys",
+      "source_label": "Shadowsocks Keys",
+      "tags": [
+        "shadowsocks"
+      ],
+      "hash": "351b3e8790bb53ad",
+      "health": {
+        "status": "online",
+        "latency_ms": 199.0,
+        "ip": "13.211.199.210",
+        "error": null
+      },
+      "server_score": 42.6,
+      "score": 42.6,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 76.8,
         "protocol": 80,
         "source": 60,
         "fingerprint": 50,
@@ -2827,162 +2823,6 @@
       },
       "status": "good",
       "rank": 74
-    },
-    {
-      "protocol": "vless",
-      "host": "a7.memqexa.ir",
-      "port": 2087,
-      "uuid": "97d35c17-7141-4dda-daf3-10d95eae9dee",
-      "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": null,
-      "name": "VLESS",
-      "original_uri": "vless://97d35c17-7141-4dda-daf3-10d95eae9dee@a7.memqexa.ir:2087?alpn=h2%2Chttp%2F1.1%2Ch3&amp;encryption=none&amp;extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&amp;fp=chrome&amp;host=a7.memqexa.ir&amp;mode=auto&amp;path=%2FBetForward&amp;pcs=53cc1fbfe99f0f407a9f7438bc1194f1eb6f1118d944e8c896754344f75b9a09&amp;security=tls&amp;sni=a7.memqexa.ir&amp;type=xhttp&amp;x_padding_bytes=100-1000#",
-      "normalized": true,
-      "source_channel": "V2rayCollector",
-      "source_label": "V2Ray Collector",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "0e6face2b6948e21",
-      "health": {
-        "status": "online",
-        "latency_ms": 262.5,
-        "ip": "212.80.9.156",
-        "error": null
-      },
-      "server_score": 43.1,
-      "score": 43.1,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 66.2,
-        "protocol": 95,
-        "source": 85,
-        "fingerprint": 50,
-        "uniqueness": 80,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 75
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "82.38.31.214",
-      "port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "***",
-      "name": " ",
-      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.214:8080#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "f74ea5b8de167e44",
-      "health": {
-        "status": "online",
-        "latency_ms": 155.4,
-        "ip": "82.38.31.214",
-        "error": null
-      },
-      "server_score": 42.7,
-      "score": 42.7,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 84.1,
-        "protocol": 80,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 80,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 76
-    },
-    {
-      "protocol": "vless",
-      "host": "melipars.netbazshop.ir",
-      "port": 54405,
-      "uuid": "04cb4bd0-fc75-4fdc-9d76-d2f34bb59d5c",
-      "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": null,
-      "name": "VLESS",
-      "original_uri": "vless://04cb4bd0-fc75-4fdc-9d76-d2f34bb59d5c@melipars.netbazshop.ir:54405?security=none&amp;encryption=mlkem768x25519plus.native.0rtt.wfZxV8ylIGqMjLlRF1l3osx1lTw-RNICU0vO-miyJ0k&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=http&amp;type=tcp#",
-      "normalized": true,
-      "source_channel": "V2rayCollector",
-      "source_label": "V2Ray Collector",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "60e36f35bd635be9",
-      "health": {
-        "status": "online",
-        "latency_ms": 397.0,
-        "ip": "37.202.251.106",
-        "error": null
-      },
-      "server_score": 41.5,
-      "score": 41.5,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 50.3,
-        "protocol": 95,
-        "source": 85,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 77
-    },
-    {
-      "protocol": "vless",
-      "host": "ger31.sarzaminshadi13.ir",
-      "port": 1980,
-      "uuid": "3db6c312-e6e2-4306-a269-3d7e79f4ad03",
-      "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": null,
-      "name": "VLESS",
-      "original_uri": "vless://3db6c312-e6e2-4306-a269-3d7e79f4ad03@ger31.sarzaminshadi13.ir:1980?mode=auto&amp;path=%2F&amp;security=reality&amp;encryption=mlkem768x25519plus.native.0rtt.CdGNFOUw6BqB_l_iyFYi2Q-IQ4p_VPHbI1b-sf33RXE&amp;pbk=nul73yl3xabE3lUOu9JZpYNE2ahSuPmcuuYcY_OecQo&amp;fp=chrome&amp;type=xhttp&amp;sni=play.google.com&amp;sid=0ab72b7d6710b4f8#",
-      "normalized": true,
-      "source_channel": "V2rayCollector",
-      "source_label": "V2Ray Collector",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "76b286d97f0de79d",
-      "health": {
-        "status": "online",
-        "latency_ms": 423.4,
-        "ip": "81.12.80.78",
-        "error": null
-      },
-      "server_score": 41.0,
-      "score": 41.0,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 47.7,
-        "protocol": 95,
-        "source": 85,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "good",
-      "rank": 78
     },
     {
       "protocol": "vless",
@@ -3021,7 +2861,7 @@
         "freshness": 70
       },
       "status": "offline",
-      "rank": 79
+      "rank": 75
     },
     {
       "protocol": "vmess",
@@ -3061,127 +2901,7 @@
         "freshness": 70
       },
       "status": "offline",
-      "rank": 80
-    },
-    {
-      "protocol": "vmess",
-      "host": "tk.hzlt.tkddns.xyz",
-      "port": 22643,
-      "uuid": "98e96c9f-4bb3-39d4-9a2c-fac04257f7c7",
-      "alter_id": 2,
-      "security": "",
-      "network": "ws",
-      "tls": true,
-      "sni": "zxjp-c.tkong.cc",
-      "path": "/",
-      "name": "🇺🇸美国23 | ⬇️ 1.4MB/s",
-      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7jnvo7lm70yMyB8IOKsh++4jyAxLjRNQi9zIiwiYWRkIjoidGsuaHpsdC50a2RkbnMueHl6IiwicG9ydCI6MjI2NDMsImlkIjoiOThlOTZjOWYtNGJiMy0zOWQ0LTlhMmMtZmFjMDQyNTdmN2M3IiwidHlwZSI6IiIsImFpZCI6MiwibmV0Ijoid3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ6eGpwLWMudGtvbmcuY2MiLCJwYXRoIjoiLyIsImhvc3QiOiJ6eGpwLWMudGtvbmcuY2MifQ==",
-      "normalized": true,
-      "source_channel": "FreeV2rays",
-      "source_label": "V2Ray آزاد",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "cb4076bb2d4fae46",
-      "health": {
-        "status": "dns_fail",
-        "latency_ms": null,
-        "error": "DNS ناموفق"
-      },
-      "server_score": 33.8,
-      "score": 33.8,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 0,
-        "protocol": 75,
-        "source": 60,
-        "fingerprint": 95,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "offline",
-      "rank": 81
-    },
-    {
-      "protocol": "vmess",
-      "host": "u8.huvicloud.com",
-      "port": 443,
-      "uuid": "6796611b-260e-4d63-9016-20c27b12e420",
-      "alter_id": 0,
-      "security": "",
-      "network": "ws",
-      "tls": true,
-      "sni": "u8.huvicloud.com",
-      "path": "/6796611b-260e-4d63-9016-20c27b12e420",
-      "name": "🇺🇸美国11 | ⬇️ 2.8MB/s",
-      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7jnvo7lm70xMSB8IOKsh++4jyAyLjhNQi9zIiwiYWRkIjoidTguaHV2aWNsb3VkLmNvbSIsInBvcnQiOjQ0MywiaWQiOiI2Nzk2NjExYi0yNjBlLTRkNjMtOTAxNi0yMGMyN2IxMmU0MjAiLCJ0eXBlIjoiIiwiYWlkIjowLCJuZXQiOiJ3cyIsInRscyI6InRscyIsInNuaSI6InU4Lmh1dmljbG91ZC5jb20iLCJwYXRoIjoiLzY3OTY2MTFiLTI2MGUtNGQ2My05MDE2LTIwYzI3YjEyZTQyMCIsImhvc3QiOiJ1OC5odXZpY2xvdWQuY29tIn0=",
-      "normalized": true,
-      "source_channel": "FreeV2rays",
-      "source_label": "V2Ray آزاد",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "9b69c26091d7a3aa",
-      "health": {
-        "status": "dns_fail",
-        "latency_ms": null,
-        "error": "DNS ناموفق"
-      },
-      "server_score": 33.8,
-      "score": 33.8,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 0,
-        "protocol": 75,
-        "source": 60,
-        "fingerprint": 95,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "offline",
-      "rank": 82
-    },
-    {
-      "protocol": "vmess",
-      "host": "3sdfgvcxxx.938.pp.ua",
-      "port": 443,
-      "uuid": "0212fab5-e93c-4904-b7a8-187fd535f354",
-      "alter_id": 0,
-      "security": "",
-      "network": "ws",
-      "tls": true,
-      "sni": "3sdfgvcxxx.938.pp.ua",
-      "path": "/P879mtCoHQqaWO67qEaMINZ1",
-      "name": "🇺🇸美国14 | ⬇️ 2.2MB/s",
-      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7jnvo7lm70xNCB8IOKsh++4jyAyLjJNQi9zIiwiYWRkIjoiM3NkZmd2Y3h4eC45MzgucHAudWEiLCJwb3J0Ijo0NDMsImlkIjoiMDIxMmZhYjUtZTkzYy00OTA0LWI3YTgtMTg3ZmQ1MzVmMzU0IiwidHlwZSI6IiIsImFpZCI6MCwibmV0Ijoid3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiIzc2RmZ3ZjeHh4LjkzOC5wcC51YSIsInBhdGgiOiIvUDg3OW10Q29IUXFhV082N3FFYU1JTloxIiwiaG9zdCI6IjNzZGZndmN4eHguOTM4LnBwLnVhIn0=",
-      "normalized": true,
-      "source_channel": "FreeV2rays",
-      "source_label": "V2Ray آزاد",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "7a32e27836892ec1",
-      "health": {
-        "status": "dns_fail",
-        "latency_ms": null,
-        "error": "DNS ناموفق"
-      },
-      "server_score": 33.8,
-      "score": 33.8,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 0,
-        "protocol": 75,
-        "source": 60,
-        "fingerprint": 95,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "offline",
-      "rank": 83
+      "rank": 76
     },
     {
       "protocol": "vmess",
@@ -3221,7 +2941,7 @@
         "freshness": 70
       },
       "status": "offline",
-      "rank": 84
+      "rank": 77
     },
     {
       "protocol": "vmess",
@@ -3261,21 +2981,21 @@
         "freshness": 70
       },
       "status": "offline",
-      "rank": 85
+      "rank": 78
     },
     {
       "protocol": "vmess",
-      "host": "xc115-1.meiziba5566.com",
+      "host": "3sdfgvcxxx.938.pp.ua",
       "port": 443,
-      "uuid": "f40a8d65-a9ac-42ce-ebcc-9e6447a9866d",
+      "uuid": "0212fab5-e93c-4904-b7a8-187fd535f354",
       "alter_id": 0,
       "security": "",
       "network": "ws",
       "tls": true,
-      "sni": "xc115-1.meiziba5566.com",
-      "path": "/f40a8d65",
-      "name": "🇺🇸美国21 | ⬇️ 2.2MB/s",
-      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7jnvo7lm70yMSB8IOKsh++4jyAyLjJNQi9zIiwiYWRkIjoieGMxMTUtMS5tZWl6aWJhNTU2Ni5jb20iLCJwb3J0Ijo0NDMsImlkIjoiZjQwYThkNjUtYTlhYy00MmNlLWViY2MtOWU2NDQ3YTk4NjZkIiwidHlwZSI6IiIsImFpZCI6MCwibmV0Ijoid3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4YzExNS0xLm1laXppYmE1NTY2LmNvbSIsInBhdGgiOiIvZjQwYThkNjUifQ==",
+      "sni": "3sdfgvcxxx.938.pp.ua",
+      "path": "/P879mtCoHQqaWO67qEaMINZ1",
+      "name": "🇺🇸美国14 | ⬇️ 2.2MB/s",
+      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7jnvo7lm70xNCB8IOKsh++4jyAyLjJNQi9zIiwiYWRkIjoiM3NkZmd2Y3h4eC45MzgucHAudWEiLCJwb3J0Ijo0NDMsImlkIjoiMDIxMmZhYjUtZTkzYy00OTA0LWI3YTgtMTg3ZmQ1MzVmMzU0IiwidHlwZSI6IiIsImFpZCI6MCwibmV0Ijoid3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiIzc2RmZ3ZjeHh4LjkzOC5wcC51YSIsInBhdGgiOiIvUDg3OW10Q29IUXFhV082N3FFYU1JTloxIiwiaG9zdCI6IjNzZGZndmN4eHguOTM4LnBwLnVhIn0=",
       "normalized": true,
       "source_channel": "FreeV2rays",
       "source_label": "V2Ray آزاد",
@@ -3283,7 +3003,87 @@
         "vmess",
         "vless"
       ],
-      "hash": "f8663ef2f9768f94",
+      "hash": "7a32e27836892ec1",
+      "health": {
+        "status": "dns_fail",
+        "latency_ms": null,
+        "error": "DNS ناموفق"
+      },
+      "server_score": 33.8,
+      "score": 33.8,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 0,
+        "protocol": 75,
+        "source": 60,
+        "fingerprint": 95,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "offline",
+      "rank": 79
+    },
+    {
+      "protocol": "vmess",
+      "host": "u8.huvicloud.com",
+      "port": 443,
+      "uuid": "6796611b-260e-4d63-9016-20c27b12e420",
+      "alter_id": 0,
+      "security": "",
+      "network": "ws",
+      "tls": true,
+      "sni": "u8.huvicloud.com",
+      "path": "/6796611b-260e-4d63-9016-20c27b12e420",
+      "name": "🇺🇸美国11 | ⬇️ 2.8MB/s",
+      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7jnvo7lm70xMSB8IOKsh++4jyAyLjhNQi9zIiwiYWRkIjoidTguaHV2aWNsb3VkLmNvbSIsInBvcnQiOjQ0MywiaWQiOiI2Nzk2NjExYi0yNjBlLTRkNjMtOTAxNi0yMGMyN2IxMmU0MjAiLCJ0eXBlIjoiIiwiYWlkIjowLCJuZXQiOiJ3cyIsInRscyI6InRscyIsInNuaSI6InU4Lmh1dmljbG91ZC5jb20iLCJwYXRoIjoiLzY3OTY2MTFiLTI2MGUtNGQ2My05MDE2LTIwYzI3YjEyZTQyMCIsImhvc3QiOiJ1OC5odXZpY2xvdWQuY29tIn0=",
+      "normalized": true,
+      "source_channel": "FreeV2rays",
+      "source_label": "V2Ray آزاد",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "9b69c26091d7a3aa",
+      "health": {
+        "status": "dns_fail",
+        "latency_ms": null,
+        "error": "DNS ناموفق"
+      },
+      "server_score": 33.8,
+      "score": 33.8,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 0,
+        "protocol": 75,
+        "source": 60,
+        "fingerprint": 95,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "offline",
+      "rank": 80
+    },
+    {
+      "protocol": "vmess",
+      "host": "xcf029.facai2024.com",
+      "port": 443,
+      "uuid": "9ce4526a-c500-4c66-99b0-048e4b6b5663",
+      "alter_id": 0,
+      "security": "",
+      "network": "ws",
+      "tls": true,
+      "sni": "xcf029.facai2024.com",
+      "path": "/9ce4526a",
+      "name": "🇺🇸美国12 | ⬇️ 3.4MB/s",
+      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7jnvo7lm70xMiB8IOKsh++4jyAzLjRNQi9zIiwiYWRkIjoieGNmMDI5LmZhY2FpMjAyNC5jb20iLCJwb3J0Ijo0NDMsImlkIjoiOWNlNDUyNmEtYzUwMC00YzY2LTk5YjAtMDQ4ZTRiNmI1NjYzIiwidHlwZSI6IiIsImFpZCI6MCwibmV0Ijoid3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4Y2YwMjkuZmFjYWkyMDI0LmNvbSIsInBhdGgiOiIvOWNlNDUyNmEiLCJob3N0IjoieGNmMDI5LmZhY2FpMjAyNC5jb20ifQ==",
+      "normalized": true,
+      "source_channel": "FreeV2rays",
+      "source_label": "V2Ray آزاد",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "32adea1f8ac2bbc0",
       "health": {
         "status": "timeout",
         "latency_ms": null,
@@ -3301,7 +3101,127 @@
         "freshness": 70
       },
       "status": "offline",
-      "rank": 86
+      "rank": 81
+    },
+    {
+      "protocol": "vmess",
+      "host": "tk.hzlt.tkddns.xyz",
+      "port": 22643,
+      "uuid": "98e96c9f-4bb3-39d4-9a2c-fac04257f7c7",
+      "alter_id": 2,
+      "security": "",
+      "network": "ws",
+      "tls": true,
+      "sni": "zxjp-c.tkong.cc",
+      "path": "/",
+      "name": "🇺🇸美国23 | ⬇️ 1.4MB/s",
+      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7jnvo7lm70yMyB8IOKsh++4jyAxLjRNQi9zIiwiYWRkIjoidGsuaHpsdC50a2RkbnMueHl6IiwicG9ydCI6MjI2NDMsImlkIjoiOThlOTZjOWYtNGJiMy0zOWQ0LTlhMmMtZmFjMDQyNTdmN2M3IiwidHlwZSI6IiIsImFpZCI6MiwibmV0Ijoid3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ6eGpwLWMudGtvbmcuY2MiLCJwYXRoIjoiLyIsImhvc3QiOiJ6eGpwLWMudGtvbmcuY2MifQ==",
+      "normalized": true,
+      "source_channel": "FreeV2rays",
+      "source_label": "V2Ray آزاد",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "cb4076bb2d4fae46",
+      "health": {
+        "status": "dns_fail",
+        "latency_ms": null,
+        "error": "DNS ناموفق"
+      },
+      "server_score": 33.8,
+      "score": 33.8,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 0,
+        "protocol": 75,
+        "source": 60,
+        "fingerprint": 95,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "offline",
+      "rank": 82
+    },
+    {
+      "protocol": "vmess",
+      "host": "ray.skymirror.cc",
+      "port": 443,
+      "uuid": "c99929e1-9c82-4a33-d11e-f177247b8f63",
+      "alter_id": 0,
+      "security": "",
+      "network": "ws",
+      "tls": true,
+      "sni": "ray.skymirror.cc",
+      "path": "/",
+      "name": "🇺🇸美国20 | ⬇️ 1.8MB/s",
+      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7jnvo7lm70yMCB8IOKsh++4jyAxLjhNQi9zIiwiYWRkIjoicmF5LnNreW1pcnJvci5jYyIsInBvcnQiOjQ0MywiaWQiOiJjOTk5MjllMS05YzgyLTRhMzMtZDExZS1mMTc3MjQ3YjhmNjMiLCJ0eXBlIjoiIiwiYWlkIjowLCJuZXQiOiJ3cyIsInRscyI6InRscyIsInNuaSI6InJheS5za3ltaXJyb3IuY2MiLCJwYXRoIjoiLyJ9",
+      "normalized": true,
+      "source_channel": "FreeV2rays",
+      "source_label": "V2Ray آزاد",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "92e7c51ebe7eb5f2",
+      "health": {
+        "status": "dns_fail",
+        "latency_ms": null,
+        "error": "DNS ناموفق"
+      },
+      "server_score": 33.8,
+      "score": 33.8,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 0,
+        "protocol": 75,
+        "source": 60,
+        "fingerprint": 95,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "offline",
+      "rank": 83
+    },
+    {
+      "protocol": "vmess",
+      "host": "a.886968.xyz",
+      "port": 21369,
+      "uuid": "151187b1-c8f3-4c32-ac72-3679e264a7a3",
+      "alter_id": 0,
+      "security": "",
+      "network": "ws",
+      "tls": true,
+      "sni": "a.886968.xyz",
+      "path": "/wfdef",
+      "name": "🇸🇬新加坡2 | ⬇️ 1.7MB/s",
+      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuPCfh6zmlrDliqDlnaEyIHwg4qyH77iPIDEuN01CL3MiLCJhZGQiOiJhLjg4Njk2OC54eXoiLCJwb3J0IjoyMTM2OSwiaWQiOiIxNTExODdiMS1jOGYzLTRjMzItYWM3Mi0zNjc5ZTI2NGE3YTMiLCJ0eXBlIjoiIiwiYWlkIjowLCJuZXQiOiJ3cyIsInRscyI6InRscyIsInNuaSI6ImEuODg2OTY4Lnh5eiIsInBhdGgiOiIvd2ZkZWYiLCJob3N0IjoiYS44ODY5NjgueHl6In0=",
+      "normalized": true,
+      "source_channel": "FreeV2rays",
+      "source_label": "V2Ray آزاد",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "181d848869b0693a",
+      "health": {
+        "status": "dns_fail",
+        "latency_ms": null,
+        "error": "DNS ناموفق"
+      },
+      "server_score": 33.8,
+      "score": 33.8,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 0,
+        "protocol": 75,
+        "source": 60,
+        "fingerprint": 95,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "offline",
+      "rank": 84
     },
     {
       "protocol": "vmess",
@@ -3341,87 +3261,7 @@
         "freshness": 70
       },
       "status": "offline",
-      "rank": 87
-    },
-    {
-      "protocol": "vmess",
-      "host": "xcf036.facai2024.com",
-      "port": 443,
-      "uuid": "96c585de-c7e4-41cb-a232-9aba535ea9ac",
-      "alter_id": 0,
-      "security": "",
-      "network": "ws",
-      "tls": true,
-      "sni": "xcf036.facai2024.com",
-      "path": "/96c585de",
-      "name": "🇺🇸美国19 | ⬇️ 2.1MB/s",
-      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7jnvo7lm70xOSB8IOKsh++4jyAyLjFNQi9zIiwiYWRkIjoieGNmMDM2LmZhY2FpMjAyNC5jb20iLCJwb3J0Ijo0NDMsImlkIjoiOTZjNTg1ZGUtYzdlNC00MWNiLWEyMzItOWFiYTUzNWVhOWFjIiwidHlwZSI6IiIsImFpZCI6MCwibmV0Ijoid3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4Y2YwMzYuZmFjYWkyMDI0LmNvbSIsInBhdGgiOiIvOTZjNTg1ZGUifQ==",
-      "normalized": true,
-      "source_channel": "FreeV2rays",
-      "source_label": "V2Ray آزاد",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "a357f01de57238ef",
-      "health": {
-        "status": "timeout",
-        "latency_ms": null,
-        "error": "timeout"
-      },
-      "server_score": 33.8,
-      "score": 33.8,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 0,
-        "protocol": 75,
-        "source": 60,
-        "fingerprint": 95,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "offline",
-      "rank": 88
-    },
-    {
-      "protocol": "vmess",
-      "host": "xcmg19.dtkj0328.com",
-      "port": 443,
-      "uuid": "bc94f742-0e7b-4cf8-e897-6214f9bec8da",
-      "alter_id": 0,
-      "security": "",
-      "network": "ws",
-      "tls": true,
-      "sni": "xcmg19.dtkj0328.com",
-      "path": "/xcmg1234",
-      "name": "🇺🇸美国18 | ⬇️ 2.3MB/s",
-      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7jnvo7lm70xOCB8IOKsh++4jyAyLjNNQi9zIiwiYWRkIjoieGNtZzE5LmR0a2owMzI4LmNvbSIsInBvcnQiOjQ0MywiaWQiOiJiYzk0Zjc0Mi0wZTdiLTRjZjgtZTg5Ny02MjE0ZjliZWM4ZGEiLCJ0eXBlIjoiIiwiYWlkIjowLCJuZXQiOiJ3cyIsInRscyI6InRscyIsInNuaSI6InhjbWcxOS5kdGtqMDMyOC5jb20iLCJwYXRoIjoiL3hjbWcxMjM0IiwiaG9zdCI6InhjbWcxOS5kdGtqMDMyOC5jb20ifQ==",
-      "normalized": true,
-      "source_channel": "FreeV2rays",
-      "source_label": "V2Ray آزاد",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "89a30723a0a24a82",
-      "health": {
-        "status": "dns_fail",
-        "latency_ms": null,
-        "error": "DNS ناموفق"
-      },
-      "server_score": 33.8,
-      "score": 33.8,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 0,
-        "protocol": 75,
-        "source": 60,
-        "fingerprint": 95,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "offline",
-      "rank": 89
+      "rank": 85
     },
     {
       "protocol": "vmess",
@@ -3461,7 +3301,7 @@
         "freshness": 70
       },
       "status": "offline",
-      "rank": 90
+      "rank": 86
     },
     {
       "protocol": "vmess",
@@ -3501,19 +3341,138 @@
         "freshness": 70
       },
       "status": "offline",
-      "rank": 91
+      "rank": 87
+    },
+    {
+      "protocol": "vmess",
+      "host": "hk2.lrzdx.uk",
+      "port": 443,
+      "uuid": "db69d5bc-d36c-4903-f471-74b98c5cefe5",
+      "alter_id": 0,
+      "security": "",
+      "network": "ws",
+      "tls": true,
+      "sni": "hk2.lrzdx.uk",
+      "path": "/register",
+      "name": "🇭🇰香港2 | ⬇️ 1.2MB/s",
+      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HrfCfh7DpppnmuK8yIHwg4qyH77iPIDEuMk1CL3MiLCJhZGQiOiJoazIubHJ6ZHgudWsiLCJwb3J0Ijo0NDMsImlkIjoiZGI2OWQ1YmMtZDM2Yy00OTAzLWY0NzEtNzRiOThjNWNlZmU1IiwidHlwZSI6IiIsImFpZCI6MCwibmV0Ijoid3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJoazIubHJ6ZHgudWsiLCJwYXRoIjoiL3JlZ2lzdGVyIiwiaG9zdCI6ImhrMi5scnpkeC51ayJ9",
+      "normalized": true,
+      "source_channel": "FreeV2rays",
+      "source_label": "V2Ray آزاد",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "f083effe47536f44",
+      "health": {
+        "status": "dns_fail",
+        "latency_ms": null,
+        "error": "DNS ناموفق"
+      },
+      "server_score": 32.5,
+      "score": 32.5,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 0,
+        "protocol": 75,
+        "source": 60,
+        "fingerprint": 95,
+        "uniqueness": 80,
+        "freshness": 70
+      },
+      "status": "offline",
+      "rank": 88
+    },
+    {
+      "protocol": "vmess",
+      "host": "hk2.lrzdx.uk",
+      "port": 443,
+      "uuid": "db69d5bc-d36c-4903-f471-74b98c5cefe5",
+      "alter_id": 0,
+      "security": "",
+      "network": "ws",
+      "tls": true,
+      "sni": "hk2.lrzdx.uk",
+      "path": "/register",
+      "name": "🇭🇰香港4 | ⬇️ 1.1MB/s",
+      "original_uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HrfCfh7DpppnmuK80IHwg4qyH77iPIDEuMU1CL3MiLCJhZGQiOiJoazIubHJ6ZHgudWsiLCJwb3J0Ijo0NDMsImlkIjoiZGI2OWQ1YmMtZDM2Yy00OTAzLWY0NzEtNzRiOThjNWNlZmU1IiwidHlwZSI6IiIsImFpZCI6MCwibmV0Ijoid3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJoazIubHJ6ZHgudWsiLCJwYXRoIjoiL3JlZ2lzdGVyIn0=",
+      "normalized": true,
+      "source_channel": "FreeV2rays",
+      "source_label": "V2Ray آزاد",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "9233b3f59d916a8a",
+      "health": {
+        "status": "dns_fail",
+        "latency_ms": null,
+        "error": "DNS ناموفق"
+      },
+      "server_score": 32.5,
+      "score": 32.5,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 0,
+        "protocol": 75,
+        "source": 60,
+        "fingerprint": 95,
+        "uniqueness": 80,
+        "freshness": 70
+      },
+      "status": "offline",
+      "rank": 89
     },
     {
       "protocol": "vless",
-      "host": "35.177.158.16",
+      "host": "45.86.86.145",
+      "port": 8443,
+      "uuid": "1c34f8b9-7be0-49ed-a14d-c68ead03fd31",
+      "network": "tcp",
+      "security": "none",
+      "sni": null,
+      "path": null,
+      "name": "VLESS",
+      "original_uri": "vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:8443?alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;fp=firefox&amp;host=alvetris.shtoralink.com&amp;mode=packet-up&amp;path=%2Fassets%2Fapi%2Fv1%2Fmetrics&amp;security=tls&amp;sni=alvetris.shtoralink.com&amp;type=xhttp#",
+      "normalized": true,
+      "source_channel": "V2rayCollector",
+      "source_label": "V2Ray Collector",
+      "tags": [
+        "vmess",
+        "vless",
+        "trojan"
+      ],
+      "hash": "1f0daccfe496a8d7",
+      "health": {
+        "status": "timeout",
+        "latency_ms": null,
+        "error": "timeout"
+      },
+      "server_score": 32.4,
+      "score": 32.4,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 0,
+        "protocol": 95,
+        "source": 85,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "offline",
+      "rank": 90
+    },
+    {
+      "protocol": "vless",
+      "host": "15.236.101.112",
       "port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "network": "tcp",
       "security": "none",
       "sni": null,
       "path": null,
-      "name": "(S102)",
-      "original_uri": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.177.158.16:22222?encryption=none&amp;security=none&amp;type=tcp#(S102)",
+      "name": "(S103)",
+      "original_uri": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.101.112:22222?encryption=none&amp;security=none&amp;type=tcp#(S103)",
       "normalized": true,
       "source_channel": "PrivateVPNs",
       "source_label": "VPN خصوصی",
@@ -3522,7 +3481,46 @@
         "vless",
         "trojan"
       ],
-      "hash": "dcd330ab5ca9662c",
+      "hash": "071ad6276dbb959c",
+      "health": {
+        "status": "timeout",
+        "latency_ms": null,
+        "error": "timeout"
+      },
+      "server_score": 31.9,
+      "score": 31.9,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 0,
+        "protocol": 95,
+        "source": 80,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "offline",
+      "rank": 91
+    },
+    {
+      "protocol": "vless",
+      "host": "51.200.46.120",
+      "port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "network": "tcp",
+      "security": "none",
+      "sni": null,
+      "path": null,
+      "name": "(S101)",
+      "original_uri": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.200.46.120:22222?encryption=none&amp;security=none&amp;type=tcp#(S101)",
+      "normalized": true,
+      "source_channel": "PrivateVPNs",
+      "source_label": "VPN خصوصی",
+      "tags": [
+        "vmess",
+        "vless",
+        "trojan"
+      ],
+      "hash": "06f2b320a3fcd67e",
       "health": {
         "status": "timeout",
         "latency_ms": null,
@@ -3541,45 +3539,6 @@
       },
       "status": "offline",
       "rank": 92
-    },
-    {
-      "protocol": "vless",
-      "host": "51.44.93.1",
-      "port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
-      "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": null,
-      "name": "(S104)",
-      "original_uri": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.93.1:22222?encryption=none&amp;security=none&amp;type=tcp#(S104)",
-      "normalized": true,
-      "source_channel": "PrivateVPNs",
-      "source_label": "VPN خصوصی",
-      "tags": [
-        "vmess",
-        "vless",
-        "trojan"
-      ],
-      "hash": "1a7947833b77d645",
-      "health": {
-        "status": "timeout",
-        "latency_ms": null,
-        "error": "timeout"
-      },
-      "server_score": 31.9,
-      "score": 31.9,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 0,
-        "protocol": 95,
-        "source": 80,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "offline",
-      "rank": 93
     },
     {
       "protocol": "vless",
@@ -3618,11 +3577,11 @@
         "freshness": 70
       },
       "status": "offline",
-      "rank": 94
+      "rank": 93
     },
     {
       "protocol": "vless",
-      "host": "35.180.213.143",
+      "host": "51.44.93.1",
       "port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "network": "tcp",
@@ -3630,7 +3589,7 @@
       "sni": null,
       "path": null,
       "name": "(S104)",
-      "original_uri": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.180.213.143:22222?encryption=none&amp;security=none&amp;type=tcp#(S104)",
+      "original_uri": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.93.1:22222?encryption=none&amp;security=none&amp;type=tcp#(S104)",
       "normalized": true,
       "source_channel": "PrivateVPNs",
       "source_label": "VPN خصوصی",
@@ -3639,7 +3598,46 @@
         "vless",
         "trojan"
       ],
-      "hash": "fa3e2e77e32280e5",
+      "hash": "1a7947833b77d645",
+      "health": {
+        "status": "timeout",
+        "latency_ms": null,
+        "error": "timeout"
+      },
+      "server_score": 31.9,
+      "score": 31.9,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 0,
+        "protocol": 95,
+        "source": 80,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "offline",
+      "rank": 94
+    },
+    {
+      "protocol": "vless",
+      "host": "13.36.190.99",
+      "port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "network": "tcp",
+      "security": "none",
+      "sni": null,
+      "path": null,
+      "name": "(S103)",
+      "original_uri": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.190.99:22222?encryption=none&amp;security=none&amp;type=tcp#(S103)",
+      "normalized": true,
+      "source_channel": "PrivateVPNs",
+      "source_label": "VPN خصوصی",
+      "tags": [
+        "vmess",
+        "vless",
+        "trojan"
+      ],
+      "hash": "bd61ae4988977429",
       "health": {
         "status": "timeout",
         "latency_ms": null,
@@ -3660,70 +3658,67 @@
       "rank": 95
     },
     {
-      "protocol": "vless",
-      "host": "15.236.164.61",
-      "port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
-      "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": null,
-      "name": "(S104)",
-      "original_uri": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.164.61:22222?encryption=none&amp;security=none&amp;type=tcp#(S104)",
+      "protocol": "shadowsocks",
+      "host": "198.244.201.129",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "***",
+      "name": "@ghand_sheken",
+      "original_uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.201.129:19999#%40ghand_sheken",
       "normalized": true,
-      "source_channel": "PrivateVPNs",
-      "source_label": "VPN خصوصی",
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
       "tags": [
         "vmess",
-        "vless",
-        "trojan"
+        "vless"
       ],
-      "hash": "8b19c3a3fe61a01d",
+      "hash": "ef630a0c5e94a482",
       "health": {
-        "status": "timeout",
-        "latency_ms": null,
-        "error": "timeout"
+        "status": "online",
+        "latency_ms": 1100.3,
+        "ip": "198.244.201.129",
+        "error": null
       },
-      "server_score": 31.9,
-      "score": 31.9,
+      "server_score": 31.2,
+      "score": 31.2,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 0,
-        "protocol": 95,
-        "source": 80,
+        "health": 13.3,
+        "protocol": 80,
+        "source": 60,
         "fingerprint": 50,
         "uniqueness": 100,
         "freshness": 70
       },
-      "status": "offline",
+      "status": "fair",
       "rank": 96
     },
     {
       "protocol": "shadowsocks",
-      "host": "54.195.132.67",
+      "host": "108.132.9.181",
       "port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "***",
-      "name": "🇩🇪 25 @shadowsockskeys",
-      "original_uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6VnVPZ1dxVTJhOEV3MFc4VndUVnpYQy9nZXZWa1pLZHpIeFhtRW5mckM0WT0@54.195.132.67:443#%F0%9F%87%A9%F0%9F%87%AA%2025%20%40shadowsockskeys",
+      "name": "🇩🇪25@shadowsockskeys",
+      "original_uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6eVJHSmh3a01BaWgzbGM0VXFyUHJFeDV0THg2RkdHSFJYeXZReTNWYytQTT0@108.132.9.181:443#%F0%9F%87%A9%F0%9F%87%AA25%40shadowsockskeys",
       "normalized": true,
       "source_channel": "ShadowsocksKeys",
       "source_label": "Shadowsocks Keys",
       "tags": [
         "shadowsocks"
       ],
-      "hash": "fd70263d5183bf38",
+      "hash": "0aeb054d6d1083eb",
       "health": {
         "status": "online",
-        "latency_ms": 1154.8,
-        "ip": "54.195.132.67",
+        "latency_ms": 1117.2,
+        "ip": "108.132.9.181",
         "error": null
       },
-      "server_score": 30.9,
-      "score": 30.9,
+      "server_score": 31.1,
+      "score": 31.1,
       "max_server_score": 60,
       "score_breakdown": {
-        "health": 11.5,
+        "health": 12.8,
         "protocol": 80,
         "source": 60,
         "fingerprint": 50,
@@ -3732,6 +3727,41 @@
       },
       "status": "fair",
       "rank": 97
+    },
+    {
+      "protocol": "shadowsocks",
+      "host": "8.211.10.54",
+      "port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "***",
+      "name": "🇩🇪 25@shadowsockskeys",
+      "original_uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.10.54:443#%F0%9F%87%A9%F0%9F%87%AA%2025%40shadowsockskeys",
+      "normalized": true,
+      "source_channel": "ShadowsocksKeys",
+      "source_label": "Shadowsocks Keys",
+      "tags": [
+        "shadowsocks"
+      ],
+      "hash": "1794e1b5ff0c531b",
+      "health": {
+        "status": "online",
+        "latency_ms": 1131.5,
+        "ip": "8.211.10.54",
+        "error": null
+      },
+      "server_score": 31.0,
+      "score": 31.0,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 12.3,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "fair",
+      "rank": 98
     },
     {
       "protocol": "vless",
@@ -3769,83 +3799,7 @@
         "freshness": 70
       },
       "status": "offline",
-      "rank": 98
-    },
-    {
-      "protocol": "vless",
-      "host": "192.255.149.219",
-      "port": 443,
-      "uuid": "9346a2f7-193d-4a9f-a64a-2386f530068e",
-      "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": null,
-      "name": " ",
-      "original_uri": "vless://9346a2f7-193d-4a9f-a64a-2386f530068e@192.255.149.219:443?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=www.cloudflare.com&amp;fp=chrome&amp;pbk=18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk&amp;sid=96c3071ad2ae0e73&amp;type=tcp&amp;headerType=none#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "a31a613649076ba1",
-      "health": {
-        "status": "timeout",
-        "latency_ms": null,
-        "error": "timeout"
-      },
-      "server_score": 30.1,
-      "score": 30.1,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 0,
-        "protocol": 95,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "offline",
       "rank": 99
-    },
-    {
-      "protocol": "vless",
-      "host": "31.59.169.173",
-      "port": 443,
-      "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
-      "network": "tcp",
-      "security": "none",
-      "sni": null,
-      "path": null,
-      "name": " ",
-      "original_uri": "vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@31.59.169.173:443?encryption=none&amp;security=reality&amp;sni=31-59-169-173.sslip.io&amp;fp=chrome&amp;pbk=QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8&amp;sid=f3893dce87b95694&amp;type=grpc&amp;serviceName=grpc&amp;mode=gun#%20",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "c8eb3babed0b953e",
-      "health": {
-        "status": "timeout",
-        "latency_ms": null,
-        "error": "timeout"
-      },
-      "server_score": 30.1,
-      "score": 30.1,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 0,
-        "protocol": 95,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "offline",
-      "rank": 100
     },
     {
       "protocol": "vless",
@@ -3883,35 +3837,76 @@
         "freshness": 70
       },
       "status": "offline",
-      "rank": 101
+      "rank": 100
     },
     {
-      "protocol": "trojan",
-      "host": "160.16.107.37",
-      "port": 3169,
-      "password": "***",
+      "protocol": "vless",
+      "host": "31.59.169.173",
+      "port": 443,
+      "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
+      "network": "tcp",
+      "security": "none",
       "sni": null,
-      "name": "Japan NTT Pc",
-      "original_uri": "trojan://44e660b0ee21cf3ac66aee2c08af85d2@160.16.107.37:3169?security=tls&amp;headerType=none&amp;type=tcp&amp;sni=www.nintendogames.net#Japan%20NTT%20Pc",
+      "path": null,
+      "name": " ",
+      "original_uri": "vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@31.59.169.173:443?encryption=none&amp;security=reality&amp;sni=31-59-169-173.sslip.io&amp;fp=chrome&amp;pbk=QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8&amp;sid=f3893dce87b95694&amp;type=grpc&amp;serviceName=grpc&amp;mode=gun#%20",
       "normalized": true,
-      "source_channel": "free4allVPN",
-      "source_label": "VPN برای همه",
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
       "tags": [
         "vmess",
-        "trojan"
+        "vless"
       ],
-      "hash": "da93e57fd3569602",
+      "hash": "c8eb3babed0b953e",
       "health": {
         "status": "timeout",
         "latency_ms": null,
         "error": "timeout"
       },
-      "server_score": 29.7,
-      "score": 29.7,
+      "server_score": 30.1,
+      "score": 30.1,
       "max_server_score": 60,
       "score_breakdown": {
         "health": 0,
-        "protocol": 90,
+        "protocol": 95,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "offline",
+      "rank": 101
+    },
+    {
+      "protocol": "vless",
+      "host": "192.255.149.219",
+      "port": 443,
+      "uuid": "9346a2f7-193d-4a9f-a64a-2386f530068e",
+      "network": "tcp",
+      "security": "none",
+      "sni": null,
+      "path": null,
+      "name": " ",
+      "original_uri": "vless://9346a2f7-193d-4a9f-a64a-2386f530068e@192.255.149.219:443?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=www.cloudflare.com&amp;fp=chrome&amp;pbk=18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk&amp;sid=96c3071ad2ae0e73&amp;type=tcp&amp;headerType=none#%20",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "a31a613649076ba1",
+      "health": {
+        "status": "timeout",
+        "latency_ms": null,
+        "error": "timeout"
+      },
+      "server_score": 30.1,
+      "score": 30.1,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 0,
+        "protocol": 95,
         "source": 60,
         "fingerprint": 50,
         "uniqueness": 100,
@@ -3956,84 +3951,39 @@
       "rank": 103
     },
     {
-      "protocol": "vmess",
-      "host": "107.175.76.215",
-      "port": 1288,
-      "uuid": "29a72eac-a4d1-4526-8fa0-d3ecc4e38b44",
-      "alter_id": 0,
-      "security": "auto",
-      "network": "tcp",
-      "tls": false,
-      "sni": "down-cdn.dingtalk.com",
-      "path": "/QQqun-737805443",
-      "name": "VMess",
-      "original_uri": "vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIiIsDQogICJhZGQiOiAiMTA3LjE3NS43Ni4yMTUiLA0KICAicG9ydCI6ICIxMjg4IiwNCiAgImlkIjogIjI5YTcyZWFjLWE0ZDEtNDUyNi04ZmEwLWQzZWNjNGUzOGI0NCIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAidGNwIiwNCiAgInR5cGUiOiAiaHR0cCIsDQogICJob3N0IjogImRvd24tY2RuLmRpbmd0YWxrLmNvbSIsDQogICJwYXRoIjogIi9RUXF1bi03Mzc4MDU0NDMiLA0KICAidGxzIjogIiIsDQogICJzbmkiOiAiIiwNCiAgImFscG4iOiAiIiwNCiAgImZwIjogIiINCn0=",
+      "protocol": "trojan",
+      "host": "160.16.107.37",
+      "port": 3169,
+      "password": "***",
+      "sni": null,
+      "name": "Japan NTT Pc",
+      "original_uri": "trojan://44e660b0ee21cf3ac66aee2c08af85d2@160.16.107.37:3169?security=tls&amp;headerType=none&amp;type=tcp&amp;sni=www.nintendogames.net#Japan%20NTT%20Pc",
       "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
+      "source_channel": "free4allVPN",
+      "source_label": "VPN برای همه",
       "tags": [
         "vmess",
-        "vless"
+        "trojan"
       ],
-      "hash": "1dfbfdc83481ce9e",
+      "hash": "da93e57fd3569602",
       "health": {
         "status": "timeout",
         "latency_ms": null,
         "error": "timeout"
       },
-      "server_score": 29.6,
-      "score": 29.6,
+      "server_score": 29.7,
+      "score": 29.7,
       "max_server_score": 60,
       "score_breakdown": {
         "health": 0,
-        "protocol": 75,
+        "protocol": 90,
         "source": 60,
-        "fingerprint": 60,
+        "fingerprint": 50,
         "uniqueness": 100,
         "freshness": 70
       },
       "status": "offline",
       "rank": 104
-    },
-    {
-      "protocol": "vmess",
-      "host": "172.245.106.236",
-      "port": 52080,
-      "uuid": "069b590d-895b-4707-bf71-7c204c3f6e77",
-      "alter_id": 0,
-      "security": "auto",
-      "network": "tcp",
-      "tls": false,
-      "sni": "down-cdn.dingtalk.com",
-      "path": "/x",
-      "name": "VMess",
-      "original_uri": "vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIiIsDQogICJhZGQiOiAiMTcyLjI0NS4xMDYuMjM2IiwNCiAgInBvcnQiOiAiNTIwODAiLA0KICAiaWQiOiAiMDY5YjU5MGQtODk1Yi00NzA3LWJmNzEtN2MyMDRjM2Y2ZTc3IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ0Y3AiLA0KICAidHlwZSI6ICJodHRwIiwNCiAgImhvc3QiOiAiZG93bi1jZG4uZGluZ3RhbGsuY29tIiwNCiAgInBhdGgiOiAiL3giLA0KICAidGxzIjogIiIsDQogICJzbmkiOiAiIiwNCiAgImFscG4iOiAiIiwNCiAgImZwIjogIiINCn0=",
-      "normalized": true,
-      "source_channel": "v2ray_configs_pool",
-      "source_label": "استخر کانفیگ V2Ray",
-      "tags": [
-        "vmess",
-        "vless"
-      ],
-      "hash": "776afff734f465e7",
-      "health": {
-        "status": "timeout",
-        "latency_ms": null,
-        "error": "timeout"
-      },
-      "server_score": 29.6,
-      "score": 29.6,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 0,
-        "protocol": 75,
-        "source": 60,
-        "fingerprint": 60,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "offline",
-      "rank": 105
     },
     {
       "protocol": "vmess",
@@ -4073,37 +4023,82 @@
         "freshness": 70
       },
       "status": "offline",
-      "rank": 106
+      "rank": 105
     },
     {
-      "protocol": "shadowsocks",
-      "host": "217.60.249.112",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "***",
-      "name": "United State CGI",
-      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowZUM0WkJ2U3RPZ1FFelRwQ1lqV041@217.60.249.112:443#United%20State%20CGI",
+      "protocol": "vmess",
+      "host": "107.175.76.215",
+      "port": 1288,
+      "uuid": "29a72eac-a4d1-4526-8fa0-d3ecc4e38b44",
+      "alter_id": 0,
+      "security": "auto",
+      "network": "tcp",
+      "tls": false,
+      "sni": "down-cdn.dingtalk.com",
+      "path": "/QQqun-737805443",
+      "name": "VMess",
+      "original_uri": "vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIiIsDQogICJhZGQiOiAiMTA3LjE3NS43Ni4yMTUiLA0KICAicG9ydCI6ICIxMjg4IiwNCiAgImlkIjogIjI5YTcyZWFjLWE0ZDEtNDUyNi04ZmEwLWQzZWNjNGUzOGI0NCIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAidGNwIiwNCiAgInR5cGUiOiAiaHR0cCIsDQogICJob3N0IjogImRvd24tY2RuLmRpbmd0YWxrLmNvbSIsDQogICJwYXRoIjogIi9RUXF1bi03Mzc4MDU0NDMiLA0KICAidGxzIjogIiIsDQogICJzbmkiOiAiIiwNCiAgImFscG4iOiAiIiwNCiAgImZwIjogIiINCn0=",
       "normalized": true,
-      "source_channel": "free4allVPN",
-      "source_label": "VPN برای همه",
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
       "tags": [
         "vmess",
-        "trojan"
+        "vless"
       ],
-      "hash": "0eb30231fb89f3b6",
+      "hash": "1dfbfdc83481ce9e",
       "health": {
         "status": "timeout",
         "latency_ms": null,
         "error": "timeout"
       },
-      "server_score": 28.8,
-      "score": 28.8,
+      "server_score": 29.6,
+      "score": 29.6,
       "max_server_score": 60,
       "score_breakdown": {
         "health": 0,
-        "protocol": 80,
+        "protocol": 75,
         "source": 60,
-        "fingerprint": 50,
+        "fingerprint": 60,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "offline",
+      "rank": 106
+    },
+    {
+      "protocol": "vmess",
+      "host": "172.245.106.236",
+      "port": 52080,
+      "uuid": "069b590d-895b-4707-bf71-7c204c3f6e77",
+      "alter_id": 0,
+      "security": "auto",
+      "network": "tcp",
+      "tls": false,
+      "sni": "down-cdn.dingtalk.com",
+      "path": "/x",
+      "name": "VMess",
+      "original_uri": "vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIiIsDQogICJhZGQiOiAiMTcyLjI0NS4xMDYuMjM2IiwNCiAgInBvcnQiOiAiNTIwODAiLA0KICAiaWQiOiAiMDY5YjU5MGQtODk1Yi00NzA3LWJmNzEtN2MyMDRjM2Y2ZTc3IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ0Y3AiLA0KICAidHlwZSI6ICJodHRwIiwNCiAgImhvc3QiOiAiZG93bi1jZG4uZGluZ3RhbGsuY29tIiwNCiAgInBhdGgiOiAiL3giLA0KICAidGxzIjogIiIsDQogICJzbmkiOiAiIiwNCiAgImFscG4iOiAiIiwNCiAgImZwIjogIiINCn0=",
+      "normalized": true,
+      "source_channel": "v2ray_configs_pool",
+      "source_label": "استخر کانفیگ V2Ray",
+      "tags": [
+        "vmess",
+        "vless"
+      ],
+      "hash": "776afff734f465e7",
+      "health": {
+        "status": "timeout",
+        "latency_ms": null,
+        "error": "timeout"
+      },
+      "server_score": 29.6,
+      "score": 29.6,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 0,
+        "protocol": 75,
+        "source": 60,
+        "fingerprint": 60,
         "uniqueness": 100,
         "freshness": 70
       },
@@ -4147,6 +4142,41 @@
     },
     {
       "protocol": "shadowsocks",
+      "host": "217.60.249.112",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "***",
+      "name": "United State CGI",
+      "original_uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowZUM0WkJ2U3RPZ1FFelRwQ1lqV041@217.60.249.112:443#United%20State%20CGI",
+      "normalized": true,
+      "source_channel": "free4allVPN",
+      "source_label": "VPN برای همه",
+      "tags": [
+        "vmess",
+        "trojan"
+      ],
+      "hash": "0eb30231fb89f3b6",
+      "health": {
+        "status": "timeout",
+        "latency_ms": null,
+        "error": "timeout"
+      },
+      "server_score": 28.8,
+      "score": 28.8,
+      "max_server_score": 60,
+      "score_breakdown": {
+        "health": 0,
+        "protocol": 80,
+        "source": 60,
+        "fingerprint": 50,
+        "uniqueness": 100,
+        "freshness": 70
+      },
+      "status": "offline",
+      "rank": 109
+    },
+    {
+      "protocol": "shadowsocks",
       "host": "52.214.27.51",
       "port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -4177,7 +4207,7 @@
         "freshness": 70
       },
       "status": "offline",
-      "rank": 109
+      "rank": 110
     },
     {
       "protocol": "shadowsocks",
@@ -4211,42 +4241,8 @@
         "freshness": 70
       },
       "status": "offline",
-      "rank": 110
-    },
-    {
-      "protocol": "shadowsocks",
-      "host": "18.134.228.166",
-      "port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "***",
-      "name": "🇩🇪 24@shadowsockskeys",
-      "original_uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.134.228.166:443#%F0%9F%87%A9%F0%9F%87%AA%2024%40shadowsockskeys",
-      "normalized": true,
-      "source_channel": "ShadowsocksKeys",
-      "source_label": "Shadowsocks Keys",
-      "tags": [
-        "shadowsocks"
-      ],
-      "hash": "8e99e65296e3f649",
-      "health": {
-        "status": "timeout",
-        "latency_ms": null,
-        "error": "timeout"
-      },
-      "server_score": 28.8,
-      "score": 28.8,
-      "max_server_score": 60,
-      "score_breakdown": {
-        "health": 0,
-        "protocol": 80,
-        "source": 60,
-        "fingerprint": 50,
-        "uniqueness": 100,
-        "freshness": 70
-      },
-      "status": "offline",
       "rank": 111
     }
   ],
-  "pushed_at": "2026-12-25T20:32:01Z"
+  "pushed_at": "2026-12-25T21:01:57Z"
 }
